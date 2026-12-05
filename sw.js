@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v76-edisi-sempurna-tetralogi';
+const CACHE_NAME = 'almuntalaq-v77-tts-mutiara-174-fasal73';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
