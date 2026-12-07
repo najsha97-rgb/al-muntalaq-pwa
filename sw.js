@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v78-backdrop-light-dark';
+const CACHE_NAME = 'almuntalaq-v79-credit';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
