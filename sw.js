@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v77-tts-mutiara-174-fasal73';
+const CACHE_NAME = 'almuntalaq-v78-backdrop-light-dark';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -10,6 +10,8 @@ const ASSETS_TO_CACHE = [
   './data/almuntalaq_data.json',
   './almuntalaq_islamic_icon.jpg',
   './manifest.json',
+  './images/hero-bg.jpg',
+  './images/hero-bg-dark.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/favicon.png'
