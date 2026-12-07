@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v79-credit';
+const CACHE_NAME = 'almuntalaq-v80-credit-persistent';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
