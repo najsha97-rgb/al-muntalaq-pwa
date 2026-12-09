@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v81-og-preview';
+const CACHE_NAME = 'almuntalaq-v83-baqarah';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -14,7 +14,8 @@ const ASSETS_TO_CACHE = [
   './images/hero-bg-dark.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './icons/favicon.png'
+  './icons/favicon.png',
+  './js/baqarah-player.js?v=1',
 ];
 
 self.addEventListener('install', (e) => {
@@ -40,6 +41,7 @@ self.addEventListener('activate', (e) => {
 });
 
 self.addEventListener('fetch', (e) => {
+  if (e.request.headers.has('range') || /\.mp3(\?|$)/i.test(e.request.url)) return;
   // Hanya proses request kaedah GET
   if (e.request.method !== 'GET') return;
 

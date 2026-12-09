@@ -231,13 +231,45 @@ if (allHikmahQuotes.length === 0) {
     }
   }
 
+  function smartScrollToY(targetY) {
+    const clamped = Math.max(0, Math.round(targetY));
+    const dist = Math.abs(clamped - window.scrollY);
+    window.scrollTo({ top: clamped, behavior: dist > 2200 ? 'instant' : 'smooth' });
+  }
+
+  function scrollToReaderContainer() {
+    requestAnimationFrame(() => {
+      const header = document.querySelector('.app-header');
+      const headerH = header ? header.getBoundingClientRect().height : 68;
+      const anchor = readerContainer || document.getElementById('subtopicMainTitle');
+      if (anchor) {
+        const anchorTop = anchor.getBoundingClientRect().top + window.scrollY;
+        smartScrollToY(anchorTop - headerH - 12);
+      } else {
+        smartScrollToY(0);
+      }
+    });
+  }
+
+  function goHomeToFrontpage() {
+    stopArabicSpeech();
+    if (state.mobileNavOpen) {
+      toggleMobileNav(false);
+    }
+    navigateTo(0, 0, 'layer1', { scrollToTop: true, showHero: true });
+  }
+
   // 5. Navigate to Chapter and Subtopic (Persis al-Masar)
-  window.navigateTo = function(chIdx, sIdx = 0, targetLayer = null) { return navigateTo(chIdx, sIdx, targetLayer); };
-  function navigateTo(chIdx, sIdx = 0, targetLayer = null) {
+  window.navigateTo = function(chIdx, sIdx = 0, targetLayer = null, navOpts = {}) { return navigateTo(chIdx, sIdx, targetLayer, navOpts); };
+  function navigateTo(chIdx, sIdx = 0, targetLayer = null, navOpts = {}) {
     if (chIdx < 0 || chIdx >= data.chapters.length) return;
     stopArabicSpeech();
     state.currentChapter = chIdx;
 
+    if (typeof sIdx === 'string') {
+      targetLayer = sIdx;
+      sIdx = 0;
+    }
     const ch = data.chapters[chIdx];
     if (typeof sIdx !== 'number' || sIdx < 0 || (ch.subtopics && sIdx >= ch.subtopics.length)) {
       sIdx = 0;
@@ -250,6 +282,9 @@ if (allHikmahQuotes.length === 0) {
       layerBtnLengkap.classList.toggle('active', targetLayer === 'layer1');
       layerBtnRingkasan.classList.toggle('active', targetLayer === 'layer2');
       if (layerBtnHikmah) layerBtnHikmah.classList.remove('active');
+      layerBtnLengkap.setAttribute('aria-selected', targetLayer === 'layer1');
+      layerBtnRingkasan.setAttribute('aria-selected', targetLayer === 'layer2');
+      if (layerBtnHikmah) layerBtnHikmah.setAttribute('aria-selected', 'false');
     }
 
     if (state.layer === 'layer3') {
@@ -283,7 +318,14 @@ if (allHikmahQuotes.length === 0) {
     }
 
     renderContent();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (navOpts && navOpts.showHero && heroCard) {
+      heroCard.style.display = 'block';
+    }
+    if (navOpts && navOpts.scrollToTop) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else if (!navOpts || !navOpts.skipScroll) {
+      scrollToReaderContainer();
+    }
   }
 
   // 6. Render Reader Content: Papar bahagian subtopik yang dipilih SAHAJA (Persis al-Masar)
@@ -995,58 +1037,6 @@ if (allHikmahQuotes.length === 0) {
     return formatted.replace(/___HTML_TOKEN_(\d+)___/g, (_, i) => tokens[parseInt(i, 10)]);
   }
 
-  // 7. Bottom Navigation (Prev / Next)
-  function updateBottomNav() {
-    if (state.layer === 'layer3') {
-      prevChapterBtn.disabled = false;
-      nextChapterBtn.disabled = false;
-      prevChapterBtn.innerHTML = '← Baca Versi Lengkap';
-      prevChapterBtn.title = 'Buka Versi Lengkap Bab Semasa';
-      nextChapterBtn.innerHTML = 'Baca Ringkasan Bab →';
-      nextChapterBtn.title = 'Buka Ringkasan Bab Semasa';
-      return;
-    }
-
-    prevChapterBtn.disabled = (state.currentChapter <= 0);
-    nextChapterBtn.disabled = (state.currentChapter >= data.chapters.length - 1);
-
-    if (state.currentChapter > 0) {
-      const prevCh = data.chapters[state.currentChapter - 1];
-      prevChapterBtn.innerHTML = `← ${prevCh.number}`;
-      prevChapterBtn.title = prevCh.title;
-    } else {
-      prevChapterBtn.innerHTML = '← Permulaan';
-    }
-
-    if (state.currentChapter < data.chapters.length - 1) {
-      const nextCh = data.chapters[state.currentChapter + 1];
-      nextChapterBtn.innerHTML = `${nextCh.number} →`;
-      nextChapterBtn.title = nextCh.title;
-    } else {
-      nextChapterBtn.innerHTML = 'Tamat Kitab ✓';
-    }
-  }
-
-  prevChapterBtn.addEventListener('click', () => {
-    if (state.layer === 'layer3') {
-      setLayer('layer1');
-      return;
-    }
-    if (state.currentChapter > 0) {
-      navigateTo(state.currentChapter - 1);
-    }
-  });
-
-  nextChapterBtn.addEventListener('click', () => {
-    if (state.layer === 'layer3') {
-      setLayer('layer2');
-      return;
-    }
-    if (state.currentChapter < data.chapters.length - 1) {
-      navigateTo(state.currentChapter + 1);
-    }
-  });
-
   // 8. Layer Switcher (Lengkap vs Ringkasan vs Mutiara Hikmah)
   layerBtnLengkap.addEventListener('click', () => {
     setLayer('layer1');
@@ -1362,12 +1352,22 @@ if (allHikmahQuotes.length === 0) {
     }
   });
 
-  // Brand click reset to chapter 0
-  document.getElementById('brandHomeBtn').addEventListener('click', (e) => {
-    if (e.target !== mobileMenuBtn) {
-      navigateTo(0);
-    }
-  });
+  // Brand & Footer Home buttons reset to frontpage
+  const footerHomeBtn = document.getElementById('footerHomeBtn');
+  if (footerHomeBtn) {
+    footerHomeBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      goHomeToFrontpage();
+    });
+  }
+  const brandHomeEl = document.getElementById('brandHomeBtn');
+  if (brandHomeEl) {
+    brandHomeEl.style.cursor = 'pointer';
+    brandHomeEl.addEventListener('click', (e) => {
+      if (mobileMenuBtn && (e.target === mobileMenuBtn || mobileMenuBtn.contains(e.target))) return;
+      goHomeToFrontpage();
+    });
+  }
 
   // ==========================================================================
   // ENJIN BACAAN ARAB FUSHA + MUTIARA HIKMAH DAKWAH (LAYER 3 LOGIC)
@@ -2126,7 +2126,7 @@ if (allHikmahQuotes.length === 0) {
     setLayer('layer3');
   } else {
     setLayer(state.layer);
-    navigateTo(0);
+    navigateTo(0, 0, null, { skipScroll: true });
   }
 
 

@@ -27,7 +27,7 @@
   <link rel="icon" type="image/jpeg" href="./almuntalaq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./almuntalaq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261207_v78_backdrop">
+  <link rel="stylesheet" href="./css/style.css?v=20261209_v82_nav_home">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -409,6 +409,9 @@ window.togglePeradabanModal = function(show) {
           <button class="nav-jump-btn" id="prevChapterBtn" disabled>
             ← Bab Sebelumnya
           </button>
+          <button type="button" class="nav-jump-btn nav-jump-btn--home" id="footerHomeBtn" title="Kembali ke Paparan Utama (Home)">
+            🏠 Home
+          </button>
           <button class="nav-jump-btn" id="nextChapterBtn">
             Bab Seterusnya →
           </button>
@@ -447,7 +450,7 @@ window.togglePeradabanModal = function(show) {
   <!-- Scripts -->
   <script src="./data/almuntalaq_quotes.js?v=20261205_v77_tts_mutiara_174_fasal73"></script>
   <script src="./data/almuntalaq_data.js?v=20261205_v77_tts_mutiara_174_fasal73"></script>
-  <script src="./js/app.js?v=20261205_v77_tts_mutiara_174_fasal73"></script>
+  <script src="./js/app.js?v=20261209_v82_nav_home"></script>
 
   <!-- ================= MODAL UMMAH FADHILAH & PBI (SUMBANGAN AL-MUNTALAQ) ================= -->
   <div class="tarbiah-modal-overlay peradaban-modal-overlay" id="modalPeradabanSpotlight" style="display: none !important;" onclick="if(event.target===this)closePeradabanModal()">
@@ -622,5 +625,6 @@ window.togglePeradabanModal = function(show) {
     </div>
   </div>
 
+  <script defer src="./js/baqarah-player.js?v=1"></script>
 </body>
 </html>
