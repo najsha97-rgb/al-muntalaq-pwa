@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v85-clean';
+const CACHE_NAME = 'almuntalaq-v86-lightcontrast';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
