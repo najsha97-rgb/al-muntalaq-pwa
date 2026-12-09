@@ -85,8 +85,6 @@ if (allHikmahQuotes.length === 0) {
     searchResults: [],
     currentSearchResultIndex: -1,
     layer: localStorage.getItem('almuntalaq_layer') || 'layer1', // 'layer1' = Lengkap, 'layer2' = Ringkasan
-    langMode: localStorage.getItem('almuntalaq_lang_mode') || 'bilingual', // 'bilingual' | 'melayu' | 'arab'
-    showTasykil: localStorage.getItem('almuntalaq_tasykil') !== 'off',
     theme: localStorage.getItem('almuntalaq_theme') || 'dark',
     fontSize: parseFloat(localStorage.getItem('almuntalaq_fontsize') || '1.05'),
     bookmarks: JSON.parse(localStorage.getItem('almuntalaq_bookmarks') || '[]'),
@@ -101,50 +99,6 @@ if (allHikmahQuotes.length === 0) {
 
   // DOM Elements
   const chapterNavList = document.getElementById('chapterNavList');
-
-  const MUNTALAQ_TASHKIL_RE = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
-  function fmtMuntalaqAr(raw) {
-    const s = (raw || '').trim();
-    if (!s) return '';
-    return state.showTasykil ? s : s.replace(MUNTALAQ_TASHKIL_RE, '');
-  }
-
-  function applyMuntalaqLangUi() {
-    const isFull = state.layer === 'layer1';
-    const langGroup = document.getElementById('muntalaqLangGroup');
-    if (langGroup) {
-      langGroup.style.display = isFull ? '' : 'none';
-      langGroup.querySelectorAll('.lang-mode-btn').forEach(btn => {
-        const isAct = btn.getAttribute('data-lang') === state.langMode;
-        btn.classList.toggle('active', isAct);
-        btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
-      });
-    }
-    const tBtn = document.getElementById('tasykilToggleBtn');
-    if (tBtn) {
-      tBtn.classList.toggle('active', state.showTasykil);
-      tBtn.setAttribute('aria-pressed', state.showTasykil ? 'true' : 'false');
-      tBtn.textContent = state.showTasykil ? 'Tasykil: HIDUP' : 'Tasykil: PADAM';
-      tBtn.style.display = (isFull && state.langMode !== 'melayu') ? '' : 'none';
-    }
-  }
-
-  window.setMuntalaqLangMode = function(mode) {
-    if (!['bilingual', 'melayu', 'arab'].includes(mode)) return;
-    state.langMode = mode;
-    localStorage.setItem('almuntalaq_lang_mode', mode);
-    applyMuntalaqLangUi();
-    renderContent();
-  };
-
-  window.toggleMuntalaqTasykil = function() {
-    state.showTasykil = !state.showTasykil;
-    localStorage.setItem('almuntalaq_tasykil', state.showTasykil ? 'on' : 'off');
-    applyMuntalaqLangUi();
-    renderContent();
-  };
-
-  applyMuntalaqLangUi();
   const heroCard = document.getElementById('heroCard');
   const readerContainer = document.getElementById('readerContainer');
   const contentBody = document.getElementById('contentBody');
@@ -399,7 +353,6 @@ if (allHikmahQuotes.length === 0) {
       modeBadge.textContent = `${allHikmahQuotes.length} Mutiara Kata (Hadis Nabi SAW + Tokoh & Pejuang)`;
 
       updateBookmarkBtnStatus();
-      applyMuntalaqLangUi();
       const contentBody = document.getElementById('contentBody');
       contentBody.innerHTML = '';
       renderHikmahView(contentBody);
@@ -425,28 +378,20 @@ if (allHikmahQuotes.length === 0) {
     // Active layer indicator text
     const modeBadge = document.getElementById('activeModeBadge');
     const subFnCount = (sub.footnotes && sub.footnotes.length > 0) ? sub.footnotes.length : 0;
-    const hasArCount = Array.isArray(sub.arabic_paragraphs) && sub.arabic_paragraphs.length > 0;
     modeBadge.textContent = state.layer === 'layer1' 
-      ? `Versi Lengkap (${sub.paragraphs ? sub.paragraphs.length : 0} Perenggan${hasArCount ? ` · ${sub.arabic_paragraphs.length} Prg Arab` : ''}${subFnCount > 0 ? ` & ${subFnCount} Nota Kaki` : ''})` 
+      ? `Versi Lengkap (${sub.paragraphs ? sub.paragraphs.length : 0} Perenggan${subFnCount > 0 ? ` & ${subFnCount} Nota Kaki` : ''})` 
       : 'Ringkasan Eksklusif (Layer 2 - Fiqh Haraki & Intipati)';
 
-    // Update bookmark status & lang UI
+    // Update bookmark status
     updateBookmarkBtnStatus();
-    applyMuntalaqLangUi();
 
     // Render Body according to layer
     const contentBody = document.getElementById('contentBody');
     contentBody.innerHTML = '';
 
     if (state.layer === 'layer1') {
-      const hasArabic = Array.isArray(sub.arabic_paragraphs) && sub.arabic_paragraphs.length > 0;
-      const biGrid = document.createElement('div');
-      biGrid.className = 'muntalaq-bi-grid' + (state.langMode === 'bilingual' && hasArabic ? ' two-cols' : '');
-      const msCol = document.createElement('div');
-      msCol.className = 'muntalaq-col-ms';
-
       // ==================== LAYER 1: VERSI PENUH SUBTOPIK INI SAHAJA ====================
-      if ((state.langMode === 'bilingual' || state.langMode === 'melayu') && sub.paragraphs && sub.paragraphs.length > 0) {
+      if (sub.paragraphs && sub.paragraphs.length > 0) {
         sub.paragraphs.forEach(para => {
           const pType = para.type || 'text';
           const pText = para.text || '';
@@ -460,62 +405,32 @@ if (allHikmahQuotes.length === 0) {
                 <span class="sub-heading-text">${pText}</span>
               </div>
             `;
-            msCol.appendChild(h3);
+            contentBody.appendChild(h3);
           } else if (pType === 'quran') {
             const qBox = document.createElement('div');
             qBox.className = 'reader-quran-box';
             qBox.innerHTML = `<div class="quran-ayah">${pText}</div>`;
-            msCol.appendChild(qBox);
+            contentBody.appendChild(qBox);
           } else if (pType === 'arabic') {
             const arBox = document.createElement('div');
             arBox.className = 'arabic-text';
             arBox.innerHTML = pText;
-            msCol.appendChild(arBox);
+            contentBody.appendChild(arBox);
           } else if (pType === 'quote') {
             const qBox = document.createElement('blockquote');
             qBox.className = 'quote-highlight-box';
             qBox.innerHTML = formatQuoteText(pText);
-            msCol.appendChild(qBox);
+            contentBody.appendChild(qBox);
           } else {
             const p = document.createElement('p');
             p.className = 'reader-paragraph';
             p.innerHTML = pText;
-            msCol.appendChild(p);
+            contentBody.appendChild(p);
           }
         });
-        biGrid.appendChild(msCol);
-      }
-
-      if ((state.langMode === 'bilingual' && hasArabic) || state.langMode === 'arab') {
-        const arCol = document.createElement('div');
-        arCol.className = 'muntalaq-col-ar';
-        arCol.setAttribute('dir', 'rtl');
-        arCol.setAttribute('lang', 'ar');
-        if (hasArabic) {
-          const hdr = document.createElement('div');
-          hdr.className = 'muntalaq-ar-panel-hdr';
-          hdr.textContent = 'النَّصُّ العَرَبِيُّ الأَصْلِيُّ';
-          arCol.appendChild(hdr);
-          sub.arabic_paragraphs.forEach(arRaw => {
-            const txt = fmtMuntalaqAr(arRaw);
-            if (!txt) return;
-            const pAr = document.createElement('p');
-            pAr.className = 'muntalaq-ar-para';
-            pAr.setAttribute('dir', 'rtl');
-            pAr.textContent = txt;
-            arCol.appendChild(pAr);
-          });
-        } else {
-          arCol.innerHTML = '<div class="bi-ar-missing-note" dir="ltr">Halaman imbasan asal Arab bagi bahagian ini (hlm. 81–96 naskhah cetakan) tidak terdapat dalam fail PDF sumber. Pilih <strong>Selari M/A</strong> atau <strong>BM</strong> untuk membaca teks Bahasa Melayu penuh.</div>';
-        }
-        biGrid.appendChild(arCol);
-      }
-
-      contentBody.appendChild(biGrid);
-      if (hasArabic || (sub.paragraphs && sub.paragraphs.length > 0)) {
 
         // ==================== NOTA KAKI BAGI BAHAGIAN SUBTOPIK INI SAHAJA ====================
-        if (state.langMode !== 'arab' && sub.footnotes && sub.footnotes.length > 0) {
+        if (sub.footnotes && sub.footnotes.length > 0) {
           const fnSection = document.createElement('div');
           fnSection.className = 'chapter-footnotes-section';
           fnSection.id = 'chapterFootnotes';
@@ -1271,7 +1186,6 @@ if (allHikmahQuotes.length === 0) {
   function normalizeSearchText(str) {
     return (str || '')
       .toLowerCase()
-      .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
       .replace(/[\u2018\u2019\u02bb\u02bc`]/g, "'");
   }
 
@@ -1318,27 +1232,6 @@ if (allHikmahQuotes.length === 0) {
                   layerLabel: 'Versi Penuh',
                   title: `${ch.number} • ${sub.title}`,
                   snippet: highlightText(snippet, query)
-                });
-                foundInSub = true;
-                break;
-              }
-            }
-          }
-
-          // 1b. Padanan teks Arab jika belum ditemui dalam perenggan BM
-          if (!foundInSub && sub.arabic_paragraphs) {
-            for (let ap of sub.arabic_paragraphs) {
-              const normAp = normalizeSearchText(ap);
-              if (normAp.includes(normQuery)) {
-                const startIdx = Math.max(0, normAp.indexOf(normQuery) - 30);
-                const snippet = fmtMuntalaqAr(ap).substring(startIdx, startIdx + 120);
-                results.push({
-                  chIdx,
-                  subIdx: sIdx,
-                  targetLayer: 'layer1',
-                  layerLabel: 'Teks Arab',
-                  title: `${ch.number} • ${sub.title}`,
-                  snippet: `<span dir="rtl">${highlightText(snippet, query)}</span>`
                 });
                 foundInSub = true;
                 break;
