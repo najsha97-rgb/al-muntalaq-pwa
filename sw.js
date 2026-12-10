@@ -1,13 +1,13 @@
-const CACHE_NAME = 'almuntalaq-v88-quiz5jenis-v2';
+const CACHE_NAME = 'almuntalaq-v89-translit';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261209_v88_quiz5jenis',
-  './js/app.js?v=20261209_v88_quiz5jenis',
-  './data/almuntalaq_quotes.js',
+  './css/style.css?v=20261210_v89_translit',
+  './js/app.js?v=20261210_v89_translit',
+  './data/almuntalaq_quotes.js?v=20261210_v89_translit',
   './data/almuntalaq_quotes.json',
-  './data/almuntalaq_data.js?v=20261209_v88_quiz5jenis',
-  './data/almuntalaq_quiz.js?v=20261209_v88_quiz5jenis',
+  './data/almuntalaq_data.js?v=20261210_v89_translit',
+  './data/almuntalaq_quiz.js?v=20261210_v89_translit',
   './data/almuntalaq_data.json',
   './almuntalaq_islamic_icon.jpg',
   './manifest.json',

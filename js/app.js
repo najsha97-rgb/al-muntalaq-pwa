@@ -2264,6 +2264,113 @@ if (allHikmahQuotes.length === 0) {
     if (e.target === quizLockModalEl) closeQuizLockModal();
   });
 
+  const TRANSLIT_CONSONANTS = [
+    ['ا / أ / إ', '— (awal) / ’', 'Aḥmad, Islām, al-Qur’ān, al-a‘lā'],
+    ['ب', 'b', 'bāb, bay‘ah, al-Bannā'],
+    ['ت', 't', 'tarbiyah, al-tahdhīb, tawḥīd'],
+    ['ث', 'th', 'al-Thawrī, thawābit, ḥadīth'],
+    ['ج', 'j', 'jihād, al-Jawzī, jamā‘ī'],
+    ['ح', 'ḥ', 'al-ḥaqq, ḥarakī, Muḥammad'],
+    ['خ', 'kh', 'khātimah, al-khāṭir, akhlāq'],
+    ['د', 'd', 'da‘wah, al-dīn, mad‘ū'],
+    ['ذ', 'dh', 'dhikr, al-tahdhīb, al-nadhīr'],
+    ['ر', 'r', 'al-Rāsyid, al-Rāfi‘ī, rasā’il'],
+    ['ز', 'z', 'al-zuhd, zamān, zakāh'],
+    ['س', 's', 'al-sa‘ādah, siyāsah, sakīnah'],
+    ['ش', 'sy', 'al-syahīd, syarī‘ah, syūrā'],
+    ['ص', 'ṣ', 'ṣabr, maṣlaḥah, ikhlāṣ'],
+    ['ض', 'ḍ', 'al-Qaraḍāwī, al-Fuḍayl, farḍ'],
+    ['ط', 'ṭ', 'al-munṭalaq, ṭā‘ah, al-khāṭir'],
+    ['ظ', 'ẓ', 'niẓām, ẓāhir, muḥāfaẓah'],
+    ['ع', '‘', 'al-da‘wah, jamā‘ī, al-‘Asqalānī'],
+    ['غ', 'gh', 'al-Ghazālī, ghuluw, ghāyah'],
+    ['ف', 'f', 'al-fatāwā, fiqh, futūr'],
+    ['ق', 'q', 'al-Qayyim, al-qalam, al-Qur’ān'],
+    ['ك', 'k', 'kitāb, al-Kailānī, al-Kubrā'],
+    ['ل', 'l', 'li-llāh, al-‘adl, al-lughah'],
+    ['م', 'm', 'al-munṭalaq, al-Mawdūdī, majmū‘āt'],
+    ['ن', 'n', 'al-nūr, nafs, al-naṣr'],
+    ['هـ', 'h', 'himmah, hidāyah, hijrah'],
+    ['و', 'w', 'waḥy, watan, wafā’'],
+    ['ي', 'y', 'islāmiyyah, yaqīn, al-Jīlānī'],
+    ['ة', 'h / t', 'islāmiyyah (waqaf) · majmū‘at al-rasā’il (iḍāfah)'],
+    ['ء', '’', 'al-Qur’ān, rasā’il, ‘ulamā’'],
+  ];
+
+  function renderTranslitModal() {
+    const body = document.getElementById('translitModalBody');
+    if (!body) return;
+    const half = Math.ceil(TRANSLIT_CONSONANTS.length / 2);
+    const renderRows = (rows) => rows.map(([ar, rumi, ex]) => `
+      <tr>
+        <td class="translit-ar-glyph" dir="rtl" lang="ar">${escapeQuizHtml(ar)}</td>
+        <td><span class="translit-rumi-code">${escapeQuizHtml(rumi)}</span></td>
+        <td><em>${escapeQuizHtml(ex)}</em></td>
+      </tr>
+    `).join('');
+    body.innerHTML = `
+      <div class="translit-intro">
+        <h2>Piawaian Transliterasi Arab–Rumi <em>Al-Munṭalaq</em></h2>
+        <div class="translit-intro-p">Aplikasi ini menggunakan sistem transliterasi ilmiah <strong>Akademik Nusantara / JAKIM–DBP</strong> (berasaskan jadual Library of Congress dengan penyesuaian konsonan Melayu seperti <strong>sy</strong> bagi <em>ش</em>), agar bacaan istilah landasan dakwah, tokoh ulama dan kitab rujukan kekal tepat serta seragam.</div>
+      </div>
+      <div>
+        <h3 class="translit-section-title">1. Jadual Padanan Konsonan Arab – Rumi (30 Huruf &amp; Tanda)</h3>
+        <div class="translit-two-col">
+          <div class="translit-table-wrap"><table class="translit-table"><thead><tr><th>Huruf</th><th>Rumi</th><th>Contoh dalam Aplikasi</th></tr></thead><tbody>${renderRows(TRANSLIT_CONSONANTS.slice(0, half))}</tbody></table></div>
+          <div class="translit-table-wrap"><table class="translit-table"><thead><tr><th>Huruf</th><th>Rumi</th><th>Contoh dalam Aplikasi</th></tr></thead><tbody>${renderRows(TRANSLIT_CONSONANTS.slice(half))}</tbody></table></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="translit-section-title">2. Vokal Pendek, Vokal Panjang (Mad), Diftong &amp; Syaddah</h3>
+        <div class="translit-table-wrap">
+          <table class="translit-table">
+            <thead><tr><th>Kategori</th><th>Tanda / Gabungan</th><th>Padanan Rumi</th><th>Contoh Penggunaan</th></tr></thead>
+            <tbody>
+              <tr><td>Vokal Pendek</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">فَتْحَة · كَسْرَة · ضَمَّة</span></td><td><span class="translit-rumi-code">a · i · u</span></td><td><em>munṭalaq, fiqh, futūr</em></td></tr>
+              <tr><td>Vokal Panjang (Mad)</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">ا / ى · ي · و</span></td><td><span class="translit-rumi-code">ā · ī · ū</span></td><td><em>al-fatāwā, al-syahīd, al-muslimūn</em></td></tr>
+              <tr><td>Diftong</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">ـَوْ · ـَيْ</span></td><td><span class="translit-rumi-code">aw · ay</span></td><td><em>al-Mawdūdī, bay‘ah, al-Qayyim</em></td></tr>
+              <tr><td>Syaddah / Tasydīd</td><td>Huruf berganda</td><td><span class="translit-rumi-code">qq, yy, -iyy / -iyyah</span></td><td><em>al-ḥaqq, al-Qayyim, islāmiyyah</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3 class="translit-section-title">3. Kaedah Penulisan &amp; Penyelarasan Bahasa Melayu</h3>
+        <ul class="translit-rules-list">
+          <li><strong>Kata Sandang (<em>Alif-Lām</em> / الـ):</strong> Ditulis secara seragam dengan <strong>al-</strong> tanpa asimilasi syamsiah demi menjaga akar kata Arab (cth: <em>al-Da‘wah</em>, <em>al-Tarbiyah</em>, <em>al-Syahīd</em>, <em>al-Sa‘ādah</em>).</li>
+          <li><strong>Pembezaan <em>‘Ayn</em> (‘) dan <em>Hamzah</em> (’):</strong> Konsonan <strong>ع</strong> diwakili koma terbalik membuka (<strong>‘</strong>, cth: <em>jamā‘ī</em>, <em>mad‘ū</em>, <em>al-Rāfi‘ī</em>), manakala hamzah tengah/akhir <strong>ء</strong> diwakili apostrof menutup (<strong>’</strong>, cth: <em>al-Qur’ān</em>, <em>rasā’il</em>).</li>
+          <li><strong>Kata Pinjaman DBP vs Istilah Teknikal:</strong> Kata serapan baku DBP dikekalkan selesa dibaca dalam prosa Melayu (<em>al-Quran, hadis, solat, jihad, dakwah, tarbiah</em>), manakala judul, nama tokoh dan istilah khusus Arab menggunakan transliterasi penuh.</li>
+        </ul>
+      </div>
+    `;
+  }
+
+  window.openTranslitModal = function () {
+    renderTranslitModal();
+    const modal = document.getElementById('translitModal');
+    if (modal) {
+      modal.style.display = 'flex';
+      modal.classList.add('show');
+      document.body.style.overflow = 'hidden';
+    }
+  };
+
+  window.closeTranslitModal = function () {
+    const modal = document.getElementById('translitModal');
+    if (modal) {
+      modal.classList.remove('show');
+      modal.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+  };
+
+  const translitModalEl = document.getElementById('translitModal');
+  if (translitModalEl) {
+    translitModalEl.addEventListener('click', (e) => {
+      if (e.target === translitModalEl) window.closeTranslitModal();
+    });
+  }
+
   function typeLabel(t) {
     if (t === 'single') return '1. MCQ Jawapan Tunggal';
     if (t === 'multi') return '2. MCQ Multi Jawapan';
@@ -2808,6 +2915,7 @@ if (allHikmahQuotes.length === 0) {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeQuizLockModal();
+      if (typeof window.closeTranslitModal === 'function') window.closeTranslitModal();
       const modal = document.getElementById('modalPeradabanSpotlight');
       if (modal && (modal.classList.contains('show') || modal.style.display === 'flex')) {
         togglePeradabanModal(false);

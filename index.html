@@ -4,30 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#061512">
-  <meta name="description" content="Aplikasi PWA Al-Muntalaq (المنطلق) - Titik Tolak Dakwah & Landasan Asas Harakah Islamiyah karya As-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta name="description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah & Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Al-Muntalaq | Titik Tolak Dakwah</title>
+  <title>Al-Munṭalaq | Titik Tolak Dakwah</title>
 
   <!-- Open Graph / Facebook / WhatsApp / Telegram Preview -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://al-muntalaq.pages.dev/">
-  <meta property="og:title" content="Al-Muntalaq | Titik Tolak Dakwah">
-  <meta property="og:description" content="Aplikasi PWA Al-Muntalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islamiyah karya As-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta property="og:title" content="Al-Munṭalaq | Titik Tolak Dakwah">
+  <meta property="og:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
   <meta property="og:image" content="https://al-muntalaq.pages.dev/almuntalaq_islamic_icon.jpg">
   <meta property="og:image:type" content="image/jpeg">
 
   <!-- Twitter / X Card Preview -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://al-muntalaq.pages.dev/">
-  <meta name="twitter:title" content="Al-Muntalaq | Titik Tolak Dakwah">
-  <meta name="twitter:description" content="Aplikasi PWA Al-Muntalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islamiyah karya As-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta name="twitter:title" content="Al-Munṭalaq | Titik Tolak Dakwah">
+  <meta name="twitter:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
   <meta name="twitter:image" content="https://al-muntalaq.pages.dev/almuntalaq_islamic_icon.jpg">
 
   <link rel="icon" type="image/jpeg" href="./almuntalaq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./almuntalaq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261209_v88_quiz5jenis">
+  <link rel="stylesheet" href="./css/style.css?v=20261210_v89_translit">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -267,8 +267,8 @@ window.togglePeradabanModal = function(show) {
       </button>
       <img src="./almuntalaq_islamic_icon.jpg" alt="Logo Al-Muntalaq" class="brand-logo">
       <div class="brand-text">
-        <h1>AL-MUNTALAQ <span class="ar-badge">المُنْطَلَق</span></h1>
-        <div class="brand-subtitle">Titik Tolak Dakwah & Landasan Harakah Islamiyah</div>
+        <h1>AL-MUNṬALAQ <span class="ar-badge">المُنْطَلَق</span></h1>
+        <div class="brand-subtitle">Titik Tolak Dakwah & Landasan Harakah Islāmiyyah</div>
       </div>
     </div>
 
@@ -289,6 +289,9 @@ window.togglePeradabanModal = function(show) {
         </button>
         <button class="layer-btn" id="btnHeaderPeradaban" role="tab" aria-selected="false" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
           🌍 <span>Ummah &amp; PBI</span>
+        </button>
+        <button class="layer-btn" id="openTranslitBtn" role="button" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
+          <svg style="width:15px;height:15px;vertical-align:-2px;margin-right:4px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Transliterasi</span>
         </button>
       </div>
 
@@ -351,9 +354,9 @@ window.togglePeradabanModal = function(show) {
       <!-- Hero / Introduction Card -->
       <div class="hero-card" id="heroCard">
         <span class="hero-badge">— SIRI ASAS HARAKAH DAKWAH —</span>
-        <h2 class="hero-title">AL-MUNTALAQ <span class="hero-ar-title">(المُنْطَلَق)</span></h2>
+        <h2 class="hero-title">AL-MUNṬALAQ <span class="hero-ar-title">(المُنْطَلَق)</span></h2>
         <p class="hero-desc">
-          Karya permulaan agung As-Syeikh Muhammad Ahmad Ar-Rasyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
+          Karya permulaan agung Al-Syeikh Muhammad Ahmad Ar-Rasyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
         </p>
         <div class="hero-stats">
           <div class="stat-item">
@@ -458,6 +461,21 @@ window.togglePeradabanModal = function(show) {
     </div>
   </div>
 
+  <!-- Modal Kaedah Transliterasi -->
+  <div class="search-results-overlay" id="translitModal" style="display:none;align-items:center;justify-content:center;" role="dialog" aria-modal="true" aria-labelledby="translitModalTitle">
+    <div class="translit-modal-card">
+      <div class="translit-modal-head">
+        <div class="translit-modal-title" id="translitModalTitle">Kaedah Transliterasi Arab–Rumi Aplikasi</div>
+        <button type="button" class="fq-btn" id="closeTranslitModal" onclick="closeTranslitModal()" aria-label="Tutup Kaedah Transliterasi">✕</button>
+      </div>
+      <div class="translit-modal-body" id="translitModalBody"></div>
+      <div class="translit-modal-foot">
+        <span class="translit-foot-note">Piawaian Akademik · JAKIM / DBP — <em>Al-Munṭalaq</em></span>
+        <button type="button" class="fq-btn primary" id="footerCloseTranslitModal" onclick="closeTranslitModal()">✕ Tutup</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast-notice" id="toastNotice">
     <span id="toastIcon">ℹ️</span>
@@ -465,10 +483,10 @@ window.togglePeradabanModal = function(show) {
   </div>
 
   <!-- Scripts -->
-  <script src="./data/almuntalaq_quotes.js?v=20261205_v77_tts_mutiara_174_fasal73"></script>
-  <script src="./data/almuntalaq_data.js?v=20261209_v88_quiz5jenis"></script>
-  <script src="./data/almuntalaq_quiz.js?v=20261209_v88_quiz5jenis"></script>
-  <script src="./js/app.js?v=20261209_v88_quiz5jenis"></script>
+  <script src="./data/almuntalaq_quotes.js?v=20261210_v89_translit"></script>
+  <script src="./data/almuntalaq_data.js?v=20261210_v89_translit"></script>
+  <script src="./data/almuntalaq_quiz.js?v=20261210_v89_translit"></script>
+  <script src="./js/app.js?v=20261210_v89_translit"></script>
 
   <!-- ================= MODAL UMMAH FADHILAH & PBI (SUMBANGAN AL-MUNTALAQ) ================= -->
   <div class="tarbiah-modal-overlay peradaban-modal-overlay" id="modalPeradabanSpotlight" style="display: none !important;" onclick="if(event.target===this)closePeradabanModal()">
@@ -478,7 +496,7 @@ window.togglePeradabanModal = function(show) {
         <button class="icon-btn tarbiah-modal-close" id="btnClosePeradabanModal" onclick="closePeradabanModal()" aria-label="Tutup">✕</button>
       </div>
       <h3 class="tarbiah-modal-title peradaban-modal-title">Ummah Fadhilah &amp; Peradaban Baru Islam</h3>
-      <p class="tarbiah-modal-subtitle peradaban-modal-subtitle">Sumbangan Kitab Al-Muntalaq (As-Syeikh Muhammad Ahmad al-Rasyid) Sebagai Titik Tolak Fikrah &amp; Keaslian Syariat</p>
+      <p class="tarbiah-modal-subtitle peradaban-modal-subtitle">Sumbangan Kitab Al-Munṭalaq (Al-Syeikh Muḥammad Aḥmad al-Rāsyid) Sebagai Titik Tolak Fikrah &amp; Keaslian Syariat</p>
 
       <!-- Pautan Fail Dokumen Sedia Digunakan (Word & PDF) -->
       <!-- Pautan Fail Dokumen PDF Sedia Digunakan (Satu Baris Sahaja) -->
@@ -496,7 +514,7 @@ window.togglePeradabanModal = function(show) {
             <span class="doc-icon">📕</span>
             <div class="doc-info">
               <span class="doc-main-text">Dokumen Khas PDF (.pdf)</span>
-              <span class="doc-sub-text">Sumbangan Al-Muntalaq (4.3 MB)</span>
+              <span class="doc-sub-text">Sumbangan Al-Munṭalaq (4.3 MB)</span>
             </div>
           </a>
         </div>
@@ -508,21 +526,21 @@ window.togglePeradabanModal = function(show) {
           <div class="peradaban-card-header">
             <span class="peradaban-card-icon">🧭</span>
             <div>
-              <h4 style="margin:0; font-size:1.05rem; color:var(--gold-light);">Kedudukan Al-Muntalaq dalam Strategi Peradaban</h4>
+              <h4 style="margin:0; font-size:1.05rem; color:var(--gold-light);">Kedudukan Al-Munṭalaq dalam Strategi Peradaban</h4>
               <span style="font-size:0.75rem; color:#93c5fd;">Titik Tolak Fikrah &amp; Menjawab Soalan: "Dari Mana Kita Bermula?"</span>
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Kitab <strong>Al-Muntalaq</strong> (Titik Tolak) adalah asas paling fundamental kepada Fiqh al-Da'wah wa al-Harakah. Syeikh al-Rasyid meletakkan karya ini untuk menjawab persoalan mutlak: <em>"Dari mana dan atas asas apa kita bermula?"</em>
+            Kitab <strong>Al-Munṭalaq</strong> (Titik Tolak) adalah asas paling fundamental kepada Fiqh al-Da'wah wa al-Harakah. Syeikh al-Rāsyid meletakkan karya ini untuk menjawab persoalan mutlak: <em>"Dari mana dan atas asas apa kita bermula?"</em>
           </p>
           <p class="peradaban-desc-text" style="color:#cbd5e1; margin-top:0.5rem;">
-            Dalam membina Ummah Fadhilah ke arah Kuasa Nasional, Al-Muntalaq memastikan bahawa kebangkitan umat tidak meniru acuan ideologi Barat (liberalisme dan sekularisme), sebaliknya bermula daripada ketulenan wahyu dan keaslian syariat (<em>al-aṣālah</em>) serta penyerahan mutlak hanya kepada Allah SWT.
+            Dalam membina Ummah Fadhilah ke arah Kuasa Nasional, Al-Munṭalaq memastikan bahawa kebangkitan umat tidak meniru acuan ideologi Barat (liberalisme dan sekularisme), sebaliknya bermula daripada ketulenan wahyu dan keaslian syariat (<em>al-aṣālah</em>) serta penyerahan mutlak hanya kepada Allah SWT.
           </p>
         </div>
 
         <!-- 2. Lima Teras Al-Muntalaq -->
         <h4 style="color:var(--gold-light); margin:0.5rem 0 0.25rem 0; font-size:1rem; display:flex; align-items:center; gap:6px;">
-          <span>📌</span> <span>Lima Teras Sumbangan Al-Muntalaq dalam Kuasa Nasional</span>
+          <span>📌</span> <span>Lima Teras Sumbangan Al-Munṭalaq dalam Kuasa Nasional</span>
         </h4>
 
         <!-- Teras 1 -->
@@ -535,7 +553,7 @@ window.togglePeradabanModal = function(show) {
             </div>
           </div>
           <p class="peradaban-desc-text">
-            Falsafah Barat menobatkan kebebasan hawa nafsu sebagai tuhan penentu dasar kenegaraan. Al-Muntalaq menegaskan bahawa kebangkitan Ummah Fadhilah wajib bermula dengan penolakan mutlak terhadap hawa nafsu moden. Menetapkan prinsip penyerahan mutlak kepada syariat Allah sebagai asas Tonggak 1 Kuasa Nasional (Tasawur &amp; Akidah).
+            Falsafah Barat menobatkan kebebasan hawa nafsu sebagai tuhan penentu dasar kenegaraan. Al-Munṭalaq menegaskan bahawa kebangkitan Ummah Fadhilah wajib bermula dengan penolakan mutlak terhadap hawa nafsu moden. Menetapkan prinsip penyerahan mutlak kepada syariat Allah sebagai asas Tonggak 1 Kuasa Nasional (Tasawur &amp; Akidah).
           </p>
         </div>
 
@@ -627,11 +645,11 @@ window.togglePeradabanModal = function(show) {
 
         <!-- 4. Harmonisasi Tetralogi Syeikh Muhammad Ahmad al-Rasyid -->
         <div class="tetralogi-summary-box">
-          <h4 style="margin:0 0 0.5rem 0; color:var(--gold-light); font-size:0.95rem;">📚 Harmonisasi 4 Karya Tetralogi Syeikh Muhammad Ahmad al-Rasyid:</h4>
+          <h4 style="margin:0 0 0.5rem 0; color:var(--gold-light); font-size:0.95rem;">📚 Harmonisasi 4 Karya Tetralogi Syeikh Muḥammad Aḥmad al-Rāsyid:</h4>
           <ul class="tetralogi-list">
-            <li><strong>Al-Muntalaq:</strong> Menetapkan titik mula kesedaran, memurnikan tauhid, dan membentuk minda dakwah komprehensif.</li>
+            <li><strong>Al-Munṭalaq:</strong> Menetapkan titik mula kesedaran, memurnikan tauhid, dan membentuk minda dakwah komprehensif.</li>
             <li><strong>Al-‘Awā’iq:</strong> Mengesan ranjau nafsu, halangan keperibadian, dan penyakit fitnah di jalan dakwah.</li>
-            <li><strong>Al-Raqā'iq:</strong> Menyiram roh pejuang dengan tazkiyah, ukhuwah, dan tawaduk demi mengelakkan ghuluw siasah.</li>
+            <li><strong>Al-Raqā’iq:</strong> Menyiram roh pejuang dengan tazkiyah, ukhuwah, dan tawaduk demi mengelakkan ghuluw siasah.</li>
             <li><strong>Al-Masār:</strong> Merangka seni bina perancangan, polisi pentadbiran, dan strategi peradaban watan.</li>
           </ul>
         </div>
