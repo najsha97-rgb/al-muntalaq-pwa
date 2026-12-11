@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">FASA 2 · BAB 6 HINGGA BAB 9</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#FFFFFF">Kesedaran Intelek &amp; Prinsip Amal Jamā‘ī</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#DCEEE8">Menggali khazanah salaf tentang kepimpinan umum, penggabungan tenaga dan fiqh organisasi.</text>
+  <text x="918" y="48" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="21" font-weight="700" fill="#F5D78E">جِهَادُ الْحُجَّةِ وَأُصُولُ الْعَمَلِ الْجَمَاعِيِّ</text>
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 6 · H. 121–136</text>
+    <text x="60.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Hentakan Kesedaran Cendekiawan</text>
+    <text x="60.0" y="243.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Ghaṭṭah membangkitkan mukmin bisu; menyambung</tspan><tspan x="60.0" dy="19">mata rantai generasi seperti keteladanan Imam</tspan><tspan x="60.0" dy="19">Aḥmad dalam tajmī‘ dan menteri yang berdakwah.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 7 · H. 137–154</text>
+    <text x="508.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Jihad Hujah &amp; Cahaya Surah al-‘Aṣr</text>
+    <text x="508.0" y="243.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Mengemukakan hujjah al-Qur’ān dalam setiap</tspan><tspan x="508.0" dy="19">medan pemikiran; da‘ī berhijrah bersama misi</tspan><tspan x="508.0" dy="19">dan tidak berputus asa mendidik masyarakat.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 8 · H. 155–176</text>
+    <text x="60.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Amal Jamā‘ī di Sisi Generasi Salaf</text>
+    <text x="60.0" y="445.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Menjadi rijāl ‘āmmah berpandukan huraian Ibn</tspan><tspan x="60.0" dy="19">Taimiyah tentang perlunya kesatuan amal dan</tspan><tspan x="60.0" dy="19">kewajipan saling memikul tugas dakwah.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 9 · H. 177–202</text>
+    <text x="508.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Acuan Moden Fiqh Amal Jamā‘ī</text>
+    <text x="508.0" y="445.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Sinergi kesatuan amal dan marhalah tarbiah;</tspan><tspan x="508.0" dy="19">mendepani krisis ummah dengan manhaj teratur,</tspan><tspan x="508.0" dy="19">kesedaran sejarah dan disiplin kepimpinan.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Kitab Al-Munṭalaq · Karya Muḥammad Aḥmad al-Rāsyid raḥimahullāh</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFBF7"/>
+      <stop offset="100%" stop-color="#F3EDE0"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E4739"/>
+      <stop offset="100%" stop-color="#176A54"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="16" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="932" height="592" rx="12" fill="none" stroke="#C9B387" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="14" y="14" width="932" height="130" rx="12" fill="url(#headGrad)"/>
+  <text x="42" y="45" font-family="system-ui, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F3D38A" letter-spacing="1.2">FASA 3 · BAB 10 HINGGA BAB 13</text>
+  <text x="42" y="79" font-family="Georgia, serif" font-size="25" font-weight="700" fill="#FFFFFF">Keselarasan, Panji Kebaikan &amp; Perjanjian Setia</text>
+  <text x="42" y="108" font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#DCEEE8">Menyelaraskan fikrah, mempertahankan panji di medan asal, dan memelihara kesucian mīthāq.</text>
+  <text x="918" y="48" text-anchor="end" font-family="Amiri, Traditional Arabic, serif" font-size="21" font-weight="700" fill="#F5D78E">تَنْسِيقٌ وَشُمُولٌ وَرَايَةُ الْخَيْرِ وَالْمِيثَاقُ</text>
+  <g>
+    <rect x="42.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 10 · H. 203–220</text>
+    <text x="60.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Keselarasan (Tansīq) &amp; Syumuliyyah</text>
+    <text x="60.0" y="243.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Mengatasi perbezaan cara fikir melalui pusat</tspan><tspan x="60.0" dy="19">tarbiah yang tetap serta keutamaan memimpin</tspan><tspan x="60.0" dy="19">ummah melebihi amal kebajikan terasing.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="165.0" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="165.0" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="191.0" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 11 · H. 221–240</text>
+    <text x="508.0" y="215.0" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Kibarkan Panji, Elak Hijrah Mafḍūlah</text>
+    <text x="508.0" y="243.0" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Graviti da‘ī menarik masyarakat kepada kebenaran;</tspan><tspan x="508.0" dy="19">kekal berjuang memperbaiki tanah air sendiri</tspan><tspan x="508.0" dy="19">kerana dakwahlah yang menyucikan jiwa du‘āt.</tspan></text>
+  </g>
+  <g>
+    <rect x="42.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="42.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="60.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 12 · H. 241–254</text>
+    <text x="60.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Formula Rijal &amp; Mungkar Akbar</text>
+    <text x="60.0" y="445.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="60.0" dy="0">Firasat mengenal punca kerosakan terbesar;</tspan><tspan x="60.0" dy="19">fiqh harakah tersembunyi dalam amanah dan</tspan><tspan x="60.0" dy="19">ijtihad — formula yang hanya difahami oleh rijāl.</tspan></text>
+  </g>
+  <g>
+    <rect x="490.0" y="367.5" width="428.0" height="184.5" rx="12" fill="#FFFFFF" stroke="#D9CEB8" stroke-width="1.5"/>
+    <rect x="490.0" y="367.5" width="6" height="184.5" rx="3" fill="#B68028"/>
+    <text x="508.0" y="393.5" font-family="system-ui, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#B68028" letter-spacing="0.8">BAB 13 · H. 255–276</text>
+    <text x="508.0" y="417.5" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#135D4B">Hakikat Bay‘ah &amp; Mīthāq Perjuangan</text>
+    <text x="508.0" y="445.5" font-family="system-ui, Segoe UI, sans-serif" font-size="12.5" fill="#3D4642"><tspan x="508.0" dy="0">Ketelusan perjanjian Islam seperti huraian</tspan><tspan x="508.0" dy="19">al-Bannā dan al-Mawdūdī; setia mendukung para</tspan><tspan x="508.0" dy="19">da‘ī dan teman seperjuangan sepanjang jalan.</tspan></text>
+  </g>
+  <line x1="42" y1="572" x2="918" y2="572" stroke="#D9CEB8" stroke-width="1"/>
+  <text x="42" y="593" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#5A635E">Kitab Al-Munṭalaq · Karya Muḥammad Aḥmad al-Rāsyid raḥimahullāh</text>
+  <text x="918" y="593" text-anchor="end" font-family="system-ui, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#135D4B">Web-PWA · @Nagieb.SY</text>
+</svg>

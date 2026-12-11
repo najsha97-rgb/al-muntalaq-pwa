@@ -529,7 +529,7 @@ window.ALMUNTALAQ_QUIZ = [
       "Ayat itu bermakna uzlah di dalam hutan lebih afdal daripada bermasyarakat"
     ],
     "ans": 1,
-    "exp": "\"Idzahtadaitum\" (apabila kamu mendapat hidayah) merangkumi pelaksanaan perintah Allah agar menyuruh kebaikan dan mencegah kemungkaran."
+    "exp": "\"Idhā ihtadaytum\" (apabila kamu mendapat hidayah) merangkumi pelaksanaan perintah Allah agar menyuruh kebaikan dan mencegah kemungkaran."
   },
   {
     "groupId": "g3",
@@ -1720,7 +1720,7 @@ window.ALMUNTALAQ_QUIZ = [
     "groupId": "g9",
     "type": "single",
     "topic": "Mengapa Medan Pertarungan Jiwa Lebih Sukar Daripada Mengukir Batu Keras (Bab 17)",
-    "q": "Apakah kesimpulan akhir kitab Al-Munṭalaq dalam Bab 17 (\"Fokus, Tidak Hanya Menambah Bilangan\" / Fiqh at-Tarkiz)?",
+    "q": "Apakah kesimpulan akhir kitab Al-Munṭalaq dalam Bab 17 (\"Fokus, Tidak Hanya Menambah Bilangan\" / Fiqh al-Tarkīz)?",
     "opts": [
       "Murabbi harus melupakan pemantauan individu asalkan statistik ahli meningkat",
       "Medan pertarungan tarbiah ialah jiwa manusia yang sarat naluri kekal, tamak, dan syahwat; justeru pemfokusan tarbiah pintar terhadap bilangan terdidik yang seimbang dengan tenaga murabbi lebih berkesan — sambil mengingati doa Umar RA berlindung daripada \"kekentalan orang jahat dan kelemahan orang baik\"",
@@ -1751,7 +1751,7 @@ window.ALMUNTALAQ_QUIZ = [
   {
     "groupId": "g9",
     "type": "multi",
-    "topic": "Doa Umar bin al-Khaṭṭāb RA & Pelaksanaan Fiqh at-Tarkiz (Bab 17)",
+    "topic": "Doa Umar bin al-Khaṭṭāb RA & Pelaksanaan Fiqh al-Tarkīz (Bab 17)",
     "q": "Tandakan pengajaran penutup Al-Munṭalaq daripada Bab 17 (\"Fokus, Tidak Hanya Menambah Bilangan\"):",
     "opts": [
       "Memilih anggota dengan teliti dan menyeimbangkan bilangan tajmi‘ agar setiap arahan murabbi sampai dan pengaruh luar dapat disekat",
@@ -1781,7 +1781,7 @@ window.ALMUNTALAQ_QUIZ = [
         "b": "Kedudukan teladan yang menuntut pegangan ‘azimah dan amal melebihi kata"
       },
       {
-        "a": "Fiqh at-Tarkiz",
+        "a": "Fiqh al-Tarkīz",
         "b": "Fokus membina kualiti terdidik seimbang dengan tenaga murabbi, bukan kuantiti semata"
       },
       {
@@ -1830,7 +1830,7 @@ window.ALMUNTALAQ_QUIZ = [
   {
     "groupId": "g9",
     "type": "fill",
-    "topic": "Lengkapkan Fiqh at-Tarkiz & Doa Umar RA (Bab 17)",
+    "topic": "Lengkapkan Fiqh al-Tarkīz & Doa Umar RA (Bab 17)",
     "q": "Lengkapkan kesimpulan kitab Al-Munṭalaq dalam Bab 17:",
     "parts": [
       "Tarbiah mesti mengimbangi bilangan dengan fokus kualiti ([0]) kerana kita berhadapan dengan jiwa manusia yang kompleks, sambil menyahut doa Umar RA agar terhindar daripada kegigihan orang jahat serta [1] orang yang baik."

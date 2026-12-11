@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="theme-color" content="#061512">
-  <meta name="description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah & Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta name="description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah & Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad al-Rasyid.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Al-Munṭalaq | Titik Tolak Dakwah</title>
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://al-muntalaq.pages.dev/">
   <meta property="og:title" content="Al-Munṭalaq | Titik Tolak Dakwah">
-  <meta property="og:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta property="og:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad al-Rasyid.">
   <meta property="og:image" content="https://al-muntalaq.pages.dev/almuntalaq_islamic_icon.jpg">
   <meta property="og:image:type" content="image/jpeg">
 
@@ -21,13 +21,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://al-muntalaq.pages.dev/">
   <meta name="twitter:title" content="Al-Munṭalaq | Titik Tolak Dakwah">
-  <meta name="twitter:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad Ar-Rasyid.">
+  <meta name="twitter:description" content="Aplikasi PWA Al-Munṭalaq (المنطلق) - Titik Tolak Dakwah &amp; Landasan Asas Harakah Islāmiyyah karya Al-Syeikh Muhammad Ahmad al-Rasyid.">
   <meta name="twitter:image" content="https://al-muntalaq.pages.dev/almuntalaq_islamic_icon.jpg">
 
   <link rel="icon" type="image/jpeg" href="./almuntalaq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./almuntalaq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261210_v89_translit">
+  <link rel="stylesheet" href="./css/style.css?v=20261212_v97_hdr">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -274,23 +274,32 @@ window.togglePeradabanModal = function(show) {
 
     <!-- Header Actions & Layer Switcher -->
     <div class="header-actions">
-      <div class="layer-switcher" role="tablist">
-        <button class="layer-btn active" id="btnLayerLengkap" role="tab" aria-selected="true">
+      <div class="layer-switcher" role="tablist" aria-label="Mod Paparan Kandungan Al-Muntalaq">
+        <button type="button" class="layer-btn active" id="btnLayerLengkap" role="tab" aria-selected="true">
           📖 <span>Versi Penuh</span>
         </button>
-        <button class="layer-btn" id="btnLayerRingkasan" role="tab" aria-selected="false">
+        <button type="button" class="layer-btn" id="btnLayerRingkasan" role="tab" aria-selected="false">
           ⚡ <span>Ringkasan</span>
         </button>
-        <button class="layer-btn" id="btnLayerHikmah" role="tab" aria-selected="false">
+        <button type="button" class="layer-btn" id="btnLayerModul" role="tab" aria-selected="false">
+          🗺️ <span>Modul &amp; Peta</span>
+        </button>
+        <button type="button" class="layer-btn" id="btnLayerHikmah" role="tab" aria-selected="false">
           💎 <span>Mutiara Hikmah</span>
         </button>
-        <button class="layer-btn" id="btnLayerKuiz" role="tab" aria-selected="false">
+        <button type="button" class="layer-btn" id="btnLayerGlosari" role="tab" aria-selected="false">
+          📚 <span>Glosari</span>
+        </button>
+        <button type="button" class="layer-btn" id="btnLayerKuiz" role="tab" aria-selected="false">
           📝 <span>Kuiz (98)</span>
         </button>
-        <button class="layer-btn" id="btnHeaderPeradaban" role="tab" aria-selected="false" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
+        <button type="button" class="layer-btn" id="btnLayerArkib" role="tab" aria-selected="false">
+          🗂️ <span>Nota &amp; Arkib</span>
+        </button>
+        <button type="button" class="layer-btn" id="btnHeaderPeradaban" aria-label="Buka Wawasan Ummah Fadhilah &amp; PBI" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
           🌍 <span>Ummah &amp; PBI</span>
         </button>
-        <button class="layer-btn" id="openTranslitBtn" role="button" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
+        <button type="button" class="layer-btn" id="openTranslitBtn" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
           <svg style="width:15px;height:15px;vertical-align:-2px;margin-right:4px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Transliterasi</span>
         </button>
       </div>
@@ -356,7 +365,7 @@ window.togglePeradabanModal = function(show) {
         <span class="hero-badge">— SIRI ASAS HARAKAH DAKWAH —</span>
         <h2 class="hero-title">AL-MUNṬALAQ <span class="hero-ar-title">(المُنْطَلَق)</span></h2>
         <p class="hero-desc">
-          Karya permulaan agung Al-Syeikh Muhammad Ahmad Ar-Rasyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
+          Karya permulaan agung Al-Syeikh Muhammad Ahmad al-Rasyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
         </p>
         <div class="hero-stats">
           <div class="stat-item">
@@ -398,6 +407,12 @@ window.togglePeradabanModal = function(show) {
           </div>
 
           <div class="tools-group">
+            <div class="lang-mode-group" id="muntalaqLangGroup" role="group" aria-label="Mod Paparan Bahasa">
+              <button type="button" class="tool-btn lang-mode-btn active" data-lang="bilingual" aria-pressed="true" onclick="setMuntalaqLangMode('bilingual')">Selari M/A</button>
+              <button type="button" class="tool-btn lang-mode-btn" data-lang="melayu" aria-pressed="false" onclick="setMuntalaqLangMode('melayu')">BM</button>
+              <button type="button" class="tool-btn lang-mode-btn" data-lang="arab" aria-pressed="false" onclick="setMuntalaqLangMode('arab')">BA</button>
+            </div>
+            <button type="button" class="tool-btn tasykil-btn active" id="tasykilToggleBtn" aria-pressed="true" onclick="toggleMuntalaqTasykil()" title="Hidupkan atau padamkan baris tasykil Arab">Tasykil: HIDUP</button>
             <button class="tool-btn" id="fontDecBtn" title="Kecilkan Fon">A-</button>
             <button class="tool-btn" id="fontResetBtn" title="Set Semula Saiz Fon">A</button>
             <button class="tool-btn" id="fontIncBtn" title="Besarkan Fon">A+</button>
@@ -483,10 +498,11 @@ window.togglePeradabanModal = function(show) {
   </div>
 
   <!-- Scripts -->
-  <script src="./data/almuntalaq_quotes.js?v=20261210_v89_translit"></script>
-  <script src="./data/almuntalaq_data.js?v=20261210_v89_translit"></script>
-  <script src="./data/almuntalaq_quiz.js?v=20261210_v89_translit"></script>
-  <script src="./js/app.js?v=20261210_v89_translit"></script>
+  <script src="./data/almuntalaq_quotes.js?v=20261212_v98_translit"></script>
+  <script src="./data/almuntalaq_data.js?v=20261212_v99_ringkasan"></script>
+  <script src="./data/almuntalaq_quiz.js?v=20261212_v98_translit"></script>
+  <script src="./data/almuntalaq_extras.js?v=20261212_v98_translit"></script>
+  <script src="./js/app.js?v=20261212_v98_translit"></script>
 
   <!-- ================= MODAL UMMAH FADHILAH & PBI (SUMBANGAN AL-MUNTALAQ) ================= -->
   <div class="tarbiah-modal-overlay peradaban-modal-overlay" id="modalPeradabanSpotlight" style="display: none !important;" onclick="if(event.target===this)closePeradabanModal()">
@@ -549,7 +565,7 @@ window.togglePeradabanModal = function(show) {
             <span class="tarbiah-pillar-icon">⚖️</span>
             <div class="tarbiah-pillar-titles">
               <h4>1. Menolak Hawa Nafsu Sebagai Asas Kenegaraan (Bab 1)</h4>
-              <span class="tarbiah-pillar-tag">Prinsip Penyerahan Mutlak (At-Taslīm)</span>
+              <span class="tarbiah-pillar-tag">Prinsip Penyerahan Mutlak (al-Taslīm)</span>
             </div>
           </div>
           <p class="peradaban-desc-text">
@@ -660,6 +676,20 @@ window.togglePeradabanModal = function(show) {
       </div>
     </div>
   </div>
+
+  <!-- Dialog Lightbox Poster Infografik -->
+  <dialog id="posterLightbox" class="poster-lightbox-dialog" closedby="any" aria-labelledby="posterLightboxTitle">
+    <div class="poster-lightbox-inner">
+      <div class="poster-lightbox-head">
+        <h3 id="posterLightboxTitle" class="poster-lightbox-title">Peta Konsep Infografik</h3>
+        <button type="button" class="fq-btn" id="closePosterLightbox" aria-label="Tutup Zum Poster">✕ Tutup</button>
+      </div>
+      <div class="poster-lightbox-body">
+        <img id="posterLightboxImg" src="" alt="Poster Infografik Al-Munṭalaq" />
+        <p id="posterLightboxCaption" class="poster-lightbox-caption"></p>
+      </div>
+    </div>
+  </dialog>
 
   <script defer src="./js/baqarah-player.js?v=1"></script>
 </body>
