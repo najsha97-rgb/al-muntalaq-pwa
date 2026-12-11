@@ -1038,7 +1038,7 @@ body {
 }
 
 /* ================= RESPONSIVE ================= */
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
   .app-sidebar {
     position: fixed;
     left: 0;
@@ -2741,7 +2741,6 @@ mark.content-search-match.active-match {
     color: #92400e;
     border-color: rgba(245, 158, 11, 0.3);
   }
-}
 
 /* ==========================================================================
    KESELAMATAN KANDUNGAN & KUNCI ANTI-SALIN (CONTENT PROTECTION)

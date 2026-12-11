@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v89-translit';
+const CACHE_NAME = 'almuntalaq-v89-translit-tablet';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

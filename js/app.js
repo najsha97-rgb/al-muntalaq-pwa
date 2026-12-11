@@ -201,7 +201,7 @@ if (allHikmahQuotes.length === 0) {
         // Apabila Tajuk Bab di'klik', terus buka & navigasi ke Mukadimah Bab (Subtopik 0)
         // Ini memastikan paparan kanan terus keluar kandungannya dan tidak kosong
         navigateTo(chIdx, 0);
-        if (window.innerWidth <= 900) {
+        if (window.innerWidth <= 1024) {
           toggleMobileNav(false);
         }
       });
@@ -228,7 +228,7 @@ if (allHikmahQuotes.length === 0) {
             state.activeSearchQuery = null;
             removeFloatingSearchToolbar();
             navigateTo(chIdx, sIdx);
-            if (window.innerWidth <= 900) {
+            if (window.innerWidth <= 1024) {
               toggleMobileNav(false);
             }
           });
