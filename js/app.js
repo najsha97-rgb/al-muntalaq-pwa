@@ -908,15 +908,17 @@ if (allHikmahQuotes.length === 0) {
       const hasSubSummary = sub.summary && sub.summary.trim() !== '';
       if (hasSubSummary) {
         summaryBox.innerHTML = `
-          <div class="subtopic-summary-card-direct" style="background: rgba(6, 21, 18, 0.7); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 12px; padding: 22px 26px; margin-bottom: 2rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);">
-            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1.2rem; padding-bottom: 0.8rem; border-bottom: 1px solid rgba(212, 175, 55, 0.25);">
-              <span style="font-size: 1.35rem;">⚡</span>
+          <div class="subtopic-summary-card-direct">
+            <div class="sub-summary-direct-head">
+              <span class="sub-summary-direct-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
               <div>
-                <h3 style="color: var(--gold-light); margin: 0; font-size: 1.2rem;">Intipati Ringkasan Bahagian Ini</h3>
-                <span style="color: var(--emerald-light); font-size: 0.88rem;">${sub.title}</span>
+                <h3 class="sub-summary-direct-title">Intipati Ringkasan Bahagian Ini</h3>
+                <span class="sub-summary-direct-sub">${sub.title}</span>
               </div>
             </div>
-            <div style="font-size: 1.02rem; line-height: 1.8; color: var(--text-main);">
+            <div class="sub-summary-direct-body">
               ${formatMarkdownSummary(sub.summary)}
             </div>
           </div>
@@ -926,16 +928,19 @@ if (allHikmahQuotes.length === 0) {
       // Jika Subtopik 0 (Mukadimah Bab), tampilkan juga Rumusan Keseluruhan Bab
       if (state.currentSubtopic === 0 && ch.summary && ch.summary.trim() !== '') {
         const chSumWrap = document.createElement('div');
-        chSumWrap.style.marginTop = hasSubSummary ? '2.5rem' : '0';
+        chSumWrap.className = 'chapter-summary-direct-wrap';
+        if (!hasSubSummary) chSumWrap.classList.add('is-solo');
         chSumWrap.innerHTML = `
-          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 1.2rem; padding-bottom: 0.8rem; border-bottom: 2px solid rgba(16, 185, 129, 0.35);">
-            <span style="font-size: 1.4rem;">📖</span>
+          <div class="ch-summary-direct-head">
+            <span class="ch-summary-direct-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
             <div>
-              <h3 style="color: var(--emerald-light); margin: 0; font-size: 1.25rem;">Rumusan Keseluruhan Bab (${ch.number})</h3>
-              <span style="color: var(--text-muted); font-size: 0.85rem;">Dimensi Asas & Pemetaan Fiqh Haraki</span>
+              <h3 class="ch-summary-direct-title">Rumusan Keseluruhan Bab (${ch.number})</h3>
+              <span class="ch-summary-direct-sub">Dimensi Asas &amp; Pemetaan Fiqh Haraki</span>
             </div>
           </div>
-          <div style="font-size: 1rem; line-height: 1.75; color: var(--text-main);">
+          <div class="ch-summary-direct-body">
             ${formatMarkdownSummary(ch.summary)}
           </div>
         `;

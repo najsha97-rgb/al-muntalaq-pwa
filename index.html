@@ -27,7 +27,7 @@
   <link rel="icon" type="image/jpeg" href="./almuntalaq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./almuntalaq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261212_v97_hdr">
+  <link rel="stylesheet" href="./css/style.css?v=20261212_v100_ui_pro">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -276,42 +276,52 @@ window.togglePeradabanModal = function(show) {
     <div class="header-actions">
       <div class="layer-switcher" role="tablist" aria-label="Mod Paparan Kandungan Al-Muntalaq">
         <button type="button" class="layer-btn active" id="btnLayerLengkap" role="tab" aria-selected="true">
-          📖 <span>Versi Penuh</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Versi Penuh</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerRingkasan" role="tab" aria-selected="false">
-          ⚡ <span>Ringkasan</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Ringkasan</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerModul" role="tab" aria-selected="false">
-          🗺️ <span>Modul &amp; Peta</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          <span>Modul &amp; Peta</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerHikmah" role="tab" aria-selected="false">
-          💎 <span>Mutiara Hikmah</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+          <span>Mutiara Hikmah</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerGlosari" role="tab" aria-selected="false">
-          📚 <span>Glosari</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span>Glosari</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerKuiz" role="tab" aria-selected="false">
-          📝 <span>Kuiz (98)</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <span>Kuiz (98)</span>
         </button>
         <button type="button" class="layer-btn" id="btnLayerArkib" role="tab" aria-selected="false">
-          🗂️ <span>Nota &amp; Arkib</span>
-        </button>
-        <button type="button" class="layer-btn" id="btnHeaderPeradaban" aria-label="Buka Wawasan Ummah Fadhilah &amp; PBI" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
-          🌍 <span>Ummah &amp; PBI</span>
-        </button>
-        <button type="button" class="layer-btn" id="openTranslitBtn" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
-          <svg style="width:15px;height:15px;vertical-align:-2px;margin-right:4px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>Transliterasi</span>
+          <svg class="nav-tab-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          <span>Nota &amp; Arkib</span>
         </button>
       </div>
 
-      <button class="icon-btn" id="themeToggleBtn" title="Tukar Tema (Gelap/Cerah)" aria-label="Tukar Tema">
-        ☀️
-      </button>
-
-      <a href="./pdf/Ringkasan_Al-Muntalaq.pdf" download="Ringkasan_Al-Muntalaq.pdf" target="_blank" class="pdf-download-btn" id="pdfSummaryDownloadBtn" title="Muat Turun Ringkasan Eksekutif PDF" aria-label="Muat Turun Ringkasan PDF" style="background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.4); color: var(--emerald-primary);">
-        <span class="pdf-btn-icon">📑</span>
-        <span class="pdf-btn-text">PDF Ringkasan</span>
-      </a>
+      <div class="header-tools">
+        <button type="button" class="header-tool-pill header-tool-peradaban" id="btnHeaderPeradaban" aria-label="Buka Wawasan Ummah Fadhilah &amp; PBI" title="Wawasan Ummah Fadhilah &amp; PBI" onclick="openPeradabanModal()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span class="tool-pill-text">Ummah &amp; PBI</span>
+        </button>
+        <button type="button" class="header-tool-pill" id="openTranslitBtn" aria-label="Buka Kaedah Transliterasi Arab–Rumi" title="Panduan Kaedah Transliterasi Arab–Rumi Aplikasi" onclick="openTranslitModal()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          <span class="tool-pill-text tool-pill-translit">Transliterasi</span>
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" title="Tukar Tema (Gelap/Cerah)" aria-label="Tukar Tema">
+          ☀️
+        </button>
+        <a href="./pdf/Ringkasan_Al-Muntalaq.pdf" download="Ringkasan_Al-Muntalaq.pdf" target="_blank" class="pdf-download-btn" id="pdfSummaryDownloadBtn" title="Muat Turun Ringkasan Eksekutif PDF" aria-label="Muat Turun Ringkasan PDF">
+          <svg class="pdf-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+          <span class="pdf-btn-text">PDF Ringkasan</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -323,35 +333,36 @@ window.togglePeradabanModal = function(show) {
       <!-- Search Input -->
       <div class="search-box-wrap">
         <div class="search-input-group">
-          <span class="search-icon">🔍</span>
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           <input type="text" id="searchInput" class="search-input" placeholder="Cari topik, dalil, tokoh..." autocomplete="off">
         </div>
       </div>
 
       <!-- Quick Access: Mutiara Hikmah Dakwah -->
       <div class="sidebar-hikmah-promo" id="sidebarHikmahBtn" role="button" tabindex="0" title="Buka Koleksi Mutiara Hikmah Dakwah">
-        <div class="hikmah-promo-icon">💎</div>
+        <div class="hikmah-promo-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+        </div>
         <div class="hikmah-promo-info">
           <span class="hikmah-promo-title">174 Mutiara Kata</span>
-          <span class="hikmah-promo-sub">(Hadis Nabi SAW + Tokoh & Pejuang)</span>
+          <span class="hikmah-promo-sub">Hadis, Tokoh &amp; Pejuang</span>
         </div>
         <span class="hikmah-promo-badge">Rawak</span>
       </div>
 
       <!-- Quick Access: Ummah Fadhilah & PBI (Sumbangan al-Muntalaq) -->
       <div class="sidebar-peradaban-promo" id="sidebarPeradabanBtn" role="button" tabindex="0" title="Buka Wawasan Ummah Fadhilah &amp; Peradaban Baru Islam (PBI)" onclick="openPeradabanModal()">
-        <div class="peradaban-promo-icon">🌍</div>
+        <div class="peradaban-promo-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
         <div class="peradaban-promo-info">
           <span class="peradaban-promo-title">Ummah Fadhilah &amp; PBI</span>
-          <span class="peradaban-promo-sub">(Sumbangan al-Muntalaq)</span>
+          <span class="peradaban-promo-sub">Sumbangan al-Munṭalaq</span>
         </div>
         <span class="peradaban-promo-badge">Wawasan</span>
       </div>
 
       <!-- Chapter Navigation List -->
-      <div class="sidebar-credit-pill" style="margin:0.65rem 1rem 0.25rem;padding:0.55rem 0.75rem;border-radius:10px;border:1px solid var(--border-card);background:color-mix(in srgb,var(--bg-card) 75%,transparent);font-size:0.78rem;color:var(--text-muted);line-height:1.45;">
-        ✍️ Suntingan dan susunan web-PWA oleh: <strong style="color:var(--text-gold);">@Nagieb.SY</strong>
-      </div>
       <ul class="chapter-nav-list" id="chapterNavList">
         <!-- Generated Dynamically -->
       </ul>
@@ -362,29 +373,36 @@ window.togglePeradabanModal = function(show) {
 
       <!-- Hero / Introduction Card -->
       <div class="hero-card" id="heroCard">
-        <span class="hero-badge">— SIRI ASAS HARAKAH DAKWAH —</span>
-        <h2 class="hero-title">AL-MUNṬALAQ <span class="hero-ar-title">(المُنْطَلَق)</span></h2>
+        <div class="hero-top-row">
+          <span class="hero-badge">SIRI ASAS HARAKAH DAKWAH</span>
+          <span class="hero-credit-line">Disusun oleh <strong>@Nagieb.SY</strong></span>
+        </div>
+        <h2 class="hero-title">AL-MUNṬALAQ <span class="hero-ar-title" lang="ar" dir="rtl">(المُنْطَلَق)</span></h2>
         <p class="hero-desc">
-          Karya permulaan agung Al-Syeikh Muhammad Ahmad al-Rasyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
+          Karya permulaan agung Al-Syeikh Muḥammad Aḥmad al-Rāsyid (رحمه الله) yang membina jiwa kental du'at: menolak hawa nafsu, menanam kewajipan dakwah, menghidupkan kefahaman amal jama'i, dan memfokuskan pembinaan rijal pejuang.
         </p>
         <div class="hero-stats">
           <div class="stat-item">
-            <span>📚 Bahagian:</span> <strong>18 Bahagian Lengkap</strong>
+            <span class="stat-label">Bahagian</span>
+            <strong>18 Lengkap</strong>
           </div>
           <div class="stat-item">
-            <span>📑 Sub-Tajuk:</span> <strong>107 Topik Lengkap</strong>
+            <span class="stat-label">Sub-Tajuk</span>
+            <strong id="heroSubtopicsStat">107 Topik</strong>
           </div>
           <div class="stat-item">
-            <span>📝 Nota Kaki:</span> <strong>245 Nota Kaki Ilmiah</strong>
+            <span class="stat-label">Nota Kaki</span>
+            <strong>245 Ilmiah</strong>
           </div>
           <div class="stat-item">
-            <span>💎 Mutiara:</span> <strong>174 Mutiara Kata</strong>
+            <span class="stat-label">Mutiara</span>
+            <strong>174 Kata</strong>
           </div>
-          <div class="stat-item">
-            <span>🌐 Status:</span> <strong style="color: var(--emerald-primary);">Luar Talian (Offline-First)</strong>
+          <div class="stat-item stat-item-status">
+            <span class="stat-label">Status</span>
+            <strong><span class="status-live-dot" aria-hidden="true"></span>Offline-First</strong>
           </div>
         </div>
-        <p class="hero-credit-line" style="margin-top:0.85rem;padding-top:0.65rem;border-top:1px solid var(--border-card);font-size:0.85rem;color:var(--text-muted);">✍️ Suntingan dan susunan web-PWA oleh: <strong style="color:var(--text-gold);">@Nagieb.SY</strong></p>
       </div>
 
       <!-- Reader Container -->
@@ -403,6 +421,7 @@ window.togglePeradabanModal = function(show) {
         <!-- Sticky Reading Toolbar -->
         <div class="reading-toolbar">
           <div class="mode-indicator">
+            <span class="mode-dot" aria-hidden="true"></span>
             <span id="activeModeBadge">Versi Lengkap (Teks Penuh Asal)</span>
           </div>
 
@@ -413,10 +432,12 @@ window.togglePeradabanModal = function(show) {
               <button type="button" class="tool-btn lang-mode-btn" data-lang="arab" aria-pressed="false" onclick="setMuntalaqLangMode('arab')">BA</button>
             </div>
             <button type="button" class="tool-btn tasykil-btn active" id="tasykilToggleBtn" aria-pressed="true" onclick="toggleMuntalaqTasykil()" title="Hidupkan atau padamkan baris tasykil Arab">Tasykil: HIDUP</button>
-            <button class="tool-btn" id="fontDecBtn" title="Kecilkan Fon">A-</button>
-            <button class="tool-btn" id="fontResetBtn" title="Set Semula Saiz Fon">A</button>
-            <button class="tool-btn" id="fontIncBtn" title="Besarkan Fon">A+</button>
-            <button class="tool-btn" id="bookmarkBtn" title="Tanda Bahagian Ini">☆ Tanda Buku</button>
+            <div class="font-size-group" role="group" aria-label="Saiz Teks">
+              <button type="button" class="tool-btn" id="fontDecBtn" title="Kecilkan Fon">A-</button>
+              <button type="button" class="tool-btn" id="fontResetBtn" title="Set Semula Saiz Fon">A</button>
+              <button type="button" class="tool-btn" id="fontIncBtn" title="Besarkan Fon">A+</button>
+            </div>
+            <button type="button" class="tool-btn bookmark-tool-btn" id="bookmarkBtn" title="Tanda Bahagian Ini">☆ Tanda Buku</button>
           </div>
         </div>
 
@@ -502,7 +523,7 @@ window.togglePeradabanModal = function(show) {
   <script src="./data/almuntalaq_data.js?v=20261212_v99_ringkasan"></script>
   <script src="./data/almuntalaq_quiz.js?v=20261212_v98_translit"></script>
   <script src="./data/almuntalaq_extras.js?v=20261212_v98_translit"></script>
-  <script src="./js/app.js?v=20261212_v98_translit"></script>
+  <script src="./js/app.js?v=20261212_v100_ui_pro"></script>
 
   <!-- ================= MODAL UMMAH FADHILAH & PBI (SUMBANGAN AL-MUNTALAQ) ================= -->
   <div class="tarbiah-modal-overlay peradaban-modal-overlay" id="modalPeradabanSpotlight" style="display: none !important;" onclick="if(event.target===this)closePeradabanModal()">
