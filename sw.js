@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v100-ui-pro-tts4';
+const CACHE_NAME = 'almuntalaq-v100-ui-pro-tts5';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
