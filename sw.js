@@ -1,9 +1,9 @@
-const CACHE_NAME = 'almuntalaq-v100-ui-pro-tts5';
+const CACHE_NAME = 'almuntalaq-v100-ui-pro-r2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './css/style.css?v=20261212_v100_ui_pro',
-  './js/app.js?v=20261212_v100_ui_pro',
+  './js/app.js?v=20261212_v100_ui_pro_r2',
   './data/almuntalaq_quotes.js?v=20261212_v98_translit',
   './data/almuntalaq_quotes.json',
   './data/almuntalaq_data.js?v=20261212_v99_ringkasan',
@@ -54,6 +54,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
 
   const url = new URL(e.request.url);
+  if (url.origin !== self.location.origin) return;
 
   // Strategi Network-First untuk Navigasi (HTML), Data JS/JSON, dan App JS
   const isHtml = e.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/') || url.search.includes('v=');
