@@ -825,8 +825,7 @@ body {
   font-style: normal;
   font-weight: 700;
   color: var(--emerald-primary);
-  display: block;
-  margin-bottom: 4px;
+  display: inline;
 }
 
 /* Ensure any Arabic text inside quotes is NEVER italicized */
@@ -1877,7 +1876,7 @@ body.light-theme .mobile-menu-btn:hover .menu-icon-svg {
 
 .hikmah-hero-quote .ar-quote,
 .hikmah-card-body .ar-quote,
-.ar-quote {
+div.ar-quote {
   display: block !important;
   font-family: 'Amiri', 'Traditional Arabic', 'Arabic Typesetting', 'Almarai', serif !important;
   font-style: normal !important;
@@ -1898,13 +1897,32 @@ body.light-theme .mobile-menu-btn:hover .menu-icon-svg {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
+span.ar-quote {
+  display: inline !important;
+  width: auto !important;
+  font-family: 'Amiri', 'Traditional Arabic', 'Arabic Typesetting', 'Almarai', serif !important;
+  font-style: normal !important;
+  color: var(--gold-light, #fde047) !important;
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  padding: 0 4px !important;
+  margin: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
 [data-theme="light"] .hikmah-hero-quote .ar-quote,
 [data-theme="light"] .hikmah-card-body .ar-quote,
-[data-theme="light"] .ar-quote {
+[data-theme="light"] div.ar-quote {
   color: #8c6b00 !important;
   background: rgba(212, 175, 55, 0.1) !important;
   border-right-color: #b38600 !important;
   box-shadow: 0 2px 8px rgba(212, 175, 55, 0.08);
+}
+
+[data-theme="light"] span.ar-quote {
+  color: #8c6b00 !important;
 }
 
 /* Jajaran bait syair berbilang baris: baris kedua dan seterusnya mesti rapat ke margin kanan */

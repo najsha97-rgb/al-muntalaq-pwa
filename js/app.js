@@ -1409,8 +1409,15 @@ if (allHikmahQuotes.length === 0) {
       formatted = formatted.replace(regex, '<span class="tokoh-name" style="color: var(--gold-light); font-weight: 600;">$1</span>');
     });
 
-    // Format Arabic quote brackets « ... » without italics
-    formatted = formatted.replace(/«\s*(.*?)\s*»/g, '<span class="ar-quote" dir="rtl" style="font-style: normal !important; transform: none !important; font-family: \'Amiri\', serif;">« $1 »</span>');
+    // Format quote brackets « ... »: only apply RTL Arabic styling if content is genuinely Arabic!
+    formatted = formatted.replace(/«\s*(.*?)\s*»/g, (m, p1) => {
+      const arCount = (p1.match(/[\u0600-\u06FF]/g) || []).length;
+      const latCount = (p1.match(/[a-zA-Z]/g) || []).length;
+      if (arCount > 0 && arCount >= latCount) {
+        return `<span class="ar-quote" dir="rtl" style="font-style: normal !important; transform: none !important; font-family: 'Amiri', serif;">« ${p1} »</span>`;
+      }
+      return `« ${p1} »`;
+    });
 
     // Restore protected HTML tags
     return formatted.replace(/___HTML_TOKEN_(\d+)___/g, (_, i) => tokens[parseInt(i, 10)]);
