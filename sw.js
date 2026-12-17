@@ -1,8 +1,8 @@
-const CACHE_NAME = 'almuntalaq-v103-uiv2r2';
+const CACHE_NAME = 'almuntalaq-v104-pbi';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261218_v103_uiv2r2',
+  './css/style.css?v=20261218_v104_pbi',
   './js/app.js?v=20261218_v103_uiv2r2',
   './data/almuntalaq_quotes.js?v=20261212_v98_translit',
   './data/almuntalaq_quotes.json',
