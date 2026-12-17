@@ -27,7 +27,7 @@
   <link rel="icon" type="image/jpeg" href="./almuntalaq_islamic_icon.jpg">
   <link rel="apple-touch-icon" href="./almuntalaq_islamic_icon.jpg">
   <link rel="manifest" href="./manifest.json">
-  <link rel="stylesheet" href="./css/style.css?v=20261218_v101_smooth1">
+  <link rel="stylesheet" href="./css/style.css?v=20261218_v102_uiv2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -254,6 +254,7 @@ window.togglePeradabanModal = function(show) {
 </script>
 </head>
 <body>
+  <div class="reading-progress-rail" aria-hidden="true"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
 
   <!-- ================= APP HEADER ================= -->
   <header class="app-header">
@@ -314,7 +315,7 @@ window.togglePeradabanModal = function(show) {
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
           <span class="tool-pill-text tool-pill-translit">Transliterasi</span>
         </button>
-        <button class="icon-btn" id="themeToggleBtn" title="Tukar Tema (Gelap/Cerah)" aria-label="Tukar Tema">
+        <button class="icon-btn" id="themeToggleBtn" title="Tukar Tema (Gelap / Kertas / Sepia)" aria-label="Tukar Tema">
           ☀️
         </button>
         <a href="./pdf/Ringkasan_Al-Muntalaq.pdf" download="Ringkasan_Al-Muntalaq.pdf" target="_blank" class="pdf-download-btn" id="pdfSummaryDownloadBtn" title="Muat Turun Ringkasan Eksekutif PDF" aria-label="Muat Turun Ringkasan PDF">
@@ -402,6 +403,10 @@ window.togglePeradabanModal = function(show) {
             <span class="stat-label">Status</span>
             <strong><span class="status-live-dot" aria-hidden="true"></span>Offline-First</strong>
           </div>
+          <div class="stat-item">
+            <span class="stat-label">Latar</span>
+            <strong>🕌 Masjid Nabawi</strong>
+          </div>
         </div>
       </div>
 
@@ -432,6 +437,7 @@ window.togglePeradabanModal = function(show) {
               <button type="button" class="tool-btn lang-mode-btn" data-lang="arab" aria-pressed="false" onclick="setMuntalaqLangMode('arab')">BA</button>
             </div>
             <button type="button" class="tool-btn tasykil-btn active" id="tasykilToggleBtn" aria-pressed="true" onclick="toggleMuntalaqTasykil()" title="Hidupkan atau padamkan baris tasykil Arab">Tasykil: HIDUP</button>
+            <button type="button" class="tool-btn font-style-btn active" id="fontFamilyToggleBtn" aria-pressed="true" title="Tukar Jenis Tulisan (Serif Buku / Sans Moden)">Aa Serif</button>
             <div class="font-size-group" role="group" aria-label="Saiz Teks">
               <button type="button" class="tool-btn" id="fontDecBtn" title="Kecilkan Fon">A-</button>
               <button type="button" class="tool-btn" id="fontResetBtn" title="Set Semula Saiz Fon">A</button>
@@ -523,7 +529,7 @@ window.togglePeradabanModal = function(show) {
   <script src="./data/almuntalaq_data.js?v=20261218_v101_smooth1"></script>
   <script src="./data/almuntalaq_quiz.js?v=20261212_v98_translit"></script>
   <script src="./data/almuntalaq_extras.js?v=20261212_v98_translit"></script>
-  <script src="./js/app.js?v=20261218_v101_smooth1"></script>
+  <script src="./js/app.js?v=20261218_v102_uiv2"></script>
 
   <!-- ================= MODAL UMMAH FADHILAH & PBI (SUMBANGAN AL-MUNTALAQ) ================= -->
   <div class="tarbiah-modal-overlay peradaban-modal-overlay" id="modalPeradabanSpotlight" style="display: none !important;" onclick="if(event.target===this)closePeradabanModal()">

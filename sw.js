@@ -1,9 +1,9 @@
-const CACHE_NAME = 'almuntalaq-v101-smooth1';
+const CACHE_NAME = 'almuntalaq-v102-uiv2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './css/style.css?v=20261218_v101_smooth1',
-  './js/app.js?v=20261218_v101_smooth1',
+  './css/style.css?v=20261218_v102_uiv2',
+  './js/app.js?v=20261218_v102_uiv2',
   './data/almuntalaq_quotes.js?v=20261212_v98_translit',
   './data/almuntalaq_quotes.json',
   './data/almuntalaq_data.js?v=20261218_v101_smooth1',
