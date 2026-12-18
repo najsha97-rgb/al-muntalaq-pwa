@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almuntalaq-v104-pbi-pbi-buku-infaq';
+const CACHE_NAME = 'almuntalaq-v104-pbi-pbi-buku-infaq-v2';
 const ASSETS_TO_CACHE = [
   './images/qr-infaq-duitnow.jpg',
   './',
