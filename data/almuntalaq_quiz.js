@@ -1116,7 +1116,7 @@ window.ALMUNTALAQ_QUIZ = [
     "groupId": "g6",
     "type": "single",
     "topic": "Kesalahan \"Aliran Tanpa Pusat\" & Rangkuman Usul 20 Imam al-Banna (Bab 10)",
-    "q": "Mengapakah Bab 10 mengkritik da’i yang tinggi kefahaman kitabnya tetapi enggan mengajak manusia berkumpul dalam satu pusat tarbiah berpusat?",
+    "q": "Mengapakah Bab 10 mengkritik da’i yang tinggi kefahaman bukunya tetapi enggan mengajak manusia berkumpul dalam satu pusat tarbiah berpusat?",
     "opts": [
       "Kerana membaca buku dilarang dalam dakwah",
       "Kerana aliran pengembangan yang seimbang mesti lahir daripada \"pusat yang tetap\" (markaz tsabit) serta pelaksanaan syumul meliputi seluruh aspek kehidupan sebagaimana Usul pertama dalam Usul 20 Imam al-Banna",
@@ -1720,7 +1720,7 @@ window.ALMUNTALAQ_QUIZ = [
     "groupId": "g9",
     "type": "single",
     "topic": "Mengapa Medan Pertarungan Jiwa Lebih Sukar Daripada Mengukir Batu Keras (Bab 17)",
-    "q": "Apakah kesimpulan akhir kitab Al-Munṭalaq dalam Bab 17 (\"Fokus, Tidak Hanya Menambah Bilangan\" / Fiqh al-Tarkīz)?",
+    "q": "Apakah kesimpulan akhir buku Al-Munṭalaq dalam Bab 17 (\"Fokus, Tidak Hanya Menambah Bilangan\" / Fiqh al-Tarkīz)?",
     "opts": [
       "Murabbi harus melupakan pemantauan individu asalkan statistik ahli meningkat",
       "Medan pertarungan tarbiah ialah jiwa manusia yang sarat naluri kekal, tamak, dan syahwat; justeru pemfokusan tarbiah pintar terhadap bilangan terdidik yang seimbang dengan tenaga murabbi lebih berkesan — sambil mengingati doa Umar RA berlindung daripada \"kekentalan orang jahat dan kelemahan orang baik\"",
@@ -1831,7 +1831,7 @@ window.ALMUNTALAQ_QUIZ = [
     "groupId": "g9",
     "type": "fill",
     "topic": "Lengkapkan Fiqh al-Tarkīz & Doa Umar RA (Bab 17)",
-    "q": "Lengkapkan kesimpulan kitab Al-Munṭalaq dalam Bab 17:",
+    "q": "Lengkapkan kesimpulan buku Al-Munṭalaq dalam Bab 17:",
     "parts": [
       "Tarbiah mesti mengimbangi bilangan dengan fokus kualiti ([0]) kerana kita berhadapan dengan jiwa manusia yang kompleks, sambil menyahut doa Umar RA agar terhindar daripada kegigihan orang jahat serta [1] orang yang baik."
     ],

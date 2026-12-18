@@ -1,4 +1,4 @@
-// Data Tambahan Bersepadu Kitab Al-Muntalaq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
+// Data Tambahan Bersepadu Buku Al-Muntalaq: Modul & Peta, Infografik, Glosari Istilah, Tokoh Ulama & Bibliografi Rujukan
 window.ALMUNTALAQ_EXTRAS = {
   modules: [
     {
@@ -177,7 +177,7 @@ window.ALMUNTALAQ_EXTRAS = {
       title: "Bab 17: Fokus, Tidak Hanya Menambah Bilangan",
       titleAr: "تَرْكِيزٌ لَا تَكَاثُرٌ",
       phase: "Fasa 4 · Pengasas & Fokus",
-      desc: "Penutup agung kitab: menakluki medan pertarungan jiwa manusia, beralih daripada keghairahan angka (takāthur) kepada pemantapan kualiti (tarkīz), dan peranan organisasi menyempurnakan tarbiah.",
+      desc: "Penutup agung buku: menakluki medan pertarungan jiwa manusia, beralih daripada keghairahan angka (takāthur) kepada pemantapan kualiti (tarkīz), dan peranan organisasi menyempurnakan tarbiah.",
       targetCh: 17,
       targetSt: 0
     }
@@ -187,7 +187,7 @@ window.ALMUNTALAQ_EXTRAS = {
     {
       id: "inf-01",
       src: "./images/infografik-01.svg",
-      title: "Peta Induk 4 Fasa Kitab Al-Munṭalaq",
+      title: "Peta Induk 4 Fasa Buku Al-Munṭalaq",
       caption: "Gambaran menyeluruh struktur <strong>Mukadimah &amp; 17 Bab</strong> dalam 4 fasa: Tapak Akidah, Kesedaran &amp; Amal Jamā‘ī, Tanẓīm &amp; Panji, serta Generasi Pengasas &amp; Tarkīz.",
       targetCh: 0,
       targetSt: 0
@@ -240,7 +240,7 @@ window.ALMUNTALAQ_EXTRAS = {
       term: "Al-Munṭalaq (Titik Tolak)",
       cat: "Fiqh Dakwah",
       targetCh: 0, targetSt: 0,
-      def: "Titik tolak fikrah, rohani dan haraki bagi pendakwah serta gerakan Islam; judul kitab pembuka siri <em>Iḥyā’ Fiqh al-Da‘wah</em> sebelum <em>al-‘Awā’iq</em>, <em>al-Raqā’iq</em> dan <em>al-Masār</em>."
+      def: "Titik tolak fikrah, rohani dan haraki bagi pendakwah serta gerakan Islam; judul buku pembuka siri <em>Iḥyā’ Fiqh al-Da‘wah</em> sebelum <em>al-‘Awā’iq</em>, <em>al-Raqā’iq</em> dan <em>al-Masār</em>."
     },
     {
       ar: "سَاعَةُ إِيمَانٍ",
@@ -471,7 +471,7 @@ window.ALMUNTALAQ_EXTRAS = {
       term: "Al-Tarkīz lā al-Takāthur",
       cat: "Amal Jamā‘ī & Tanẓīm",
       targetCh: 17, targetSt: 0,
-      def: "Prinsip penutup kitab: memberi fokus kepada pemantapan iman, fikrah dan kekuatan dalaman rijāl (tarkīz), bukan sekadar berbangga dengan jumlah anggota yang ramai (takāthur) (Bab 17)."
+      def: "Prinsip penutup buku: memberi fokus kepada pemantapan iman, fikrah dan kekuatan dalaman rijāl (tarkīz), bukan sekadar berbangga dengan jumlah anggota yang ramai (takāthur) (Bab 17)."
     }
   ],
 
@@ -479,7 +479,7 @@ window.ALMUNTALAQ_EXTRAS = {
     {
       era: "moden",
       dates: "1938–2024 M",
-      citations: "Pengarang Kitab",
+      citations: "Pengarang Buku",
       nameAr: "مُحَمَّد أَحْمَد الرَّاشِد",
       name: "Al-Syeikh Muḥammad Aḥmad al-Rāsyid",
       field: "Fiqh al-Da‘wah, Tarbiah Haraki & Sastera Dakwah",

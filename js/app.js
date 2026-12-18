@@ -540,7 +540,7 @@ if (allHikmahQuotes.length === 0) {
       const chTitleEl = document.getElementById('chapterMainTitle');
       if (chTitleEl) chTitleEl.textContent = 'Peta Konsep, Infografik & 18 Modul Al-Munṭalaq';
       const subTitleEl = document.getElementById('subtopicMainTitle');
-      if (subTitleEl) subTitleEl.textContent = 'Struktur 4 Fasa & Akses Pantas 18 Bahagian Kitab';
+      if (subTitleEl) subTitleEl.textContent = 'Struktur 4 Fasa & Akses Pantas 18 Bahagian Buku';
       document.getElementById('activeModeBadge').textContent = `${(EXTRAS.modules || []).length} Modul Bahagian • ${(EXTRAS.infographics || []).length} Poster Infografik`;
       updateBookmarkBtnStatus();
       applyMuntalaqLangUi();
@@ -588,7 +588,7 @@ if (allHikmahQuotes.length === 0) {
       const chTitleEl = document.getElementById('chapterMainTitle');
       if (chTitleEl) chTitleEl.textContent = 'Nota Kaki Takhrij, Tokoh Ulama & Bibliografi';
       const subTitleEl = document.getElementById('subtopicMainTitle');
-      if (subTitleEl) subTitleEl.textContent = 'Himpunan 245 Nota Kaki Ilmiah, Tokoh Rujukan & Sumber Kitab';
+      if (subTitleEl) subTitleEl.textContent = 'Himpunan 245 Nota Kaki Ilmiah, Tokoh Rujukan & Sumber Buku';
       document.getElementById('activeModeBadge').textContent = `245 Nota Kaki • ${(EXTRAS.scholars || []).length} Tokoh Ulama • ${(EXTRAS.bibliography || []).length} Kategori Bibliografi`;
       updateBookmarkBtnStatus();
       applyMuntalaqLangUi();
@@ -1106,7 +1106,7 @@ if (allHikmahQuotes.length === 0) {
       prevChapterBtn.title = prevCh.title;
     } else {
       prevChapterBtn.disabled = true;
-      prevChapterBtn.innerHTML = '← Permulaan Kitab';
+      prevChapterBtn.innerHTML = '← Permulaan Buku';
     }
 
     // Tombol Seterusnya (Next)
@@ -1122,7 +1122,7 @@ if (allHikmahQuotes.length === 0) {
       nextChapterBtn.title = nextCh.title;
     } else {
       nextChapterBtn.disabled = true;
-      nextChapterBtn.innerHTML = 'Tamat Kitab ✓';
+      nextChapterBtn.innerHTML = 'Tamat Buku ✓';
     }
   }
 
@@ -2779,7 +2779,7 @@ if (allHikmahQuotes.length === 0) {
       `━━━━━━━━━━━━━━━━━━━\n\n` +
       `"${item.quote}"\n\n` +
       `📚 Sumber: ${item.chapterNumber} - ${item.chapterTitle}\n` +
-      `🌟 Kitab Al-Muntalaq — Syeikh Muhammad Ahmad al-Rasyid\n` +
+      `🌟 Buku Al-Muntalaq — Syeikh Muhammad Ahmad al-Rasyid\n` +
       `🌐 https://al-muntalaq-dakwah.netlify.app/?v=2`;
 
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -3648,7 +3648,7 @@ if (allHikmahQuotes.length === 0) {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗺️ Peta Konsep, 6 Poster Infografik &amp; 18 Modul Bahagian</h3>
-      <p>Gambaran besar struktur kitab <em>Al-Munṭalaq</em> daripada Mukadimah hingga Bab 17 merentasi 4 fasa pembinaan du‘āt. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
+      <p>Gambaran besar struktur buku <em>Al-Munṭalaq</em> daripada Mukadimah hingga Bab 17 merentasi 4 fasa pembinaan du‘āt. Klik poster untuk zum penuh atau tekan butang modul untuk terus membaca bab berkenaan.</p>
     `;
     container.appendChild(hero);
 
@@ -3687,7 +3687,7 @@ if (allHikmahQuotes.length === 0) {
 
     const modHeading = document.createElement('div');
     modHeading.className = 'extras-section-title';
-    modHeading.innerHTML = '<span>📚 18 Modul Bahagian Kitab (Mukadimah – Bab 17)</span>';
+    modHeading.innerHTML = '<span>📚 18 Modul Bahagian Buku (Mukadimah – Bab 17)</span>';
     container.appendChild(modHeading);
 
     const filterBar = document.createElement('div');
@@ -3871,7 +3871,7 @@ if (allHikmahQuotes.length === 0) {
     hero.className = 'extras-hero-card';
     hero.innerHTML = `
       <h3>🗂️ Nota Kaki Takhrij, Tokoh Ulama &amp; Bibliografi Rujukan</h3>
-      <p>Arkib sumber ilmiah lengkap kitab <em>Al-Munṭalaq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
+      <p>Arkib sumber ilmiah lengkap buku <em>Al-Munṭalaq</em>: ${allFootnotes.length} nota kaki rujukan teks, ${allScholars.length} profil tokoh klasik serta pemikir moden, dan ${allBib.length} kategori bibliografi kitab.</p>
     `;
     container.appendChild(hero);
 
@@ -3879,7 +3879,7 @@ if (allHikmahQuotes.length === 0) {
     toolbar.className = 'extras-toolbar';
     toolbar.innerHTML = `
       <search class="extras-search-wrap">
-        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab rujukan</label>
+        <label for="arkibSearchInput" class="sr-only">Cari nota kaki, tokoh ulama, atau kitab/buku rujukan</label>
         <span class="extras-search-icon" aria-hidden="true">🔍</span>
         <input id="arkibSearchInput" type="search" class="hikmah-search-input" placeholder="Cari nombor nota, nama tokoh (cth: Ibnu Taimiyah), atau kitab..." value="${escExtrasHtml(extrasState.arkibQuery)}" autocomplete="off" />
       </search>
@@ -4002,7 +4002,7 @@ if (allHikmahQuotes.length === 0) {
       countEl.textContent = `Memaparkan ${totalBooks} karya rujukan merentas ${filteredCats.length} kategori`;
       box.className = 'extras-grid-2';
       if (!filteredCats.length) {
-        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau karya rujukan sepadan.</div>';
+        box.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-muted);">Tiada kitab atau buku rujukan sepadan.</div>';
         return;
       }
       box.innerHTML = filteredCats.map(cat => `
